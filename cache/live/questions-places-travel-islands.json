@@ -1,0 +1,205 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": null,
+  "measured_at": null,
+  "generated_at": "2026-12-23T13:52:54.087Z"
+ },
+ "category": {
+  "key": "places-travel-islands",
+  "name_ko": "섬",
+  "name_en": "Islands",
+  "name_ja": "島・離島",
+  "level": 3,
+  "geo_mode": null,
+  "priority": null,
+  "t": "place"
+ },
+ "total": 5,
+ "questions": [
+  {
+   "id": "be5b96cd-49e8-4a29-af74-06fff71aacb5",
+   "slug": "islands-visit-ko",
+   "text": "여행하기 가장 좋은 섬은 어디인가?",
+   "intent": null,
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 100,
+    "search_component": 100,
+    "estimate_component": 100,
+    "basis": "combined",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": {
+    "naver_pc": 1,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-12-09T04:32:29.914+00:00"
+   },
+   "estimates": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 1
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 1
+    }
+   ],
+   "first_measured_week": "2026-05-17",
+   "weeks_measured": 13,
+   "gate": null
+  },
+  {
+   "id": "3b742708-98cf-4cf1-ad0b-ecad0882b1e3",
+   "slug": "islands-relaxing-getaway-ko",
+   "text": "휴양하기 가장 좋은 섬은?",
+   "intent": null,
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 33.34,
+    "search_component": 0,
+    "estimate_component": 66.67,
+    "basis": "combined",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": {
+    "naver_pc": 0,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-12-09T04:23:46.646+00:00"
+   },
+   "estimates": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 2
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 2
+    }
+   ],
+   "first_measured_week": "2026-05-17",
+   "weeks_measured": 13,
+   "gate": null
+  },
+  {
+   "id": "dad43717-3062-476e-bc4f-ef90c5dc4f10",
+   "slug": "travel-islands-best-general",
+   "text": "국내 섬 여행지 추천해 줘",
+   "intent": "best",
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 16.67,
+    "search_component": null,
+    "estimate_component": 16.67,
+    "basis": "estimate_only",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": null,
+   "estimates": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 4
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 4
+    }
+   ],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9,
+   "gate": null
+  },
+  {
+   "id": "7cbba8b7-547c-44a4-bff8-d9dc2e0496d7",
+   "slug": "travel-islands-best-general-2",
+   "text": "스노클링하기 좋은 섬 어디야?",
+   "intent": "best",
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 16.67,
+    "search_component": null,
+    "estimate_component": 16.67,
+    "basis": "estimate_only",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": null,
+   "estimates": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 4
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 4
+    }
+   ],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9,
+   "gate": null
+  },
+  {
+   "id": "75e2798b-27d1-488b-acb4-8506094eedb7",
+   "slug": "islands-adventure-travel-ko",
+   "text": "모험 여행에 가장 좋은 섬은?",
+   "intent": null,
+   "topic": null,
+   "region_id": null,
+   "status": "retired",
+   "retired_at": "2026-10-23T01:39:08.087+00:00",
+   "replaced_by": "travel-islands-best-general",
+   "rank": {
+    "score": 50,
+    "search_component": 100,
+    "estimate_component": 0,
+    "basis": "combined",
+    "computed_at": "2026-10-22T06:04:52.502+00:00"
+   },
+   "signals": {
+    "naver_pc": 1,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-10-22T02:56:24.585+00:00"
+   },
+   "estimates": [
+    {
+     "model_id": "google/gemini-3.6-flash",
+     "rank": 3
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 3
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 3
+    }
+   ],
+   "first_measured_week": "2026-05-17",
+   "weeks_measured": 4,
+   "gate": null
+  }
+ ],
+ "_fetched_at": "2026-12-23T22:52:54+09:00"
+}

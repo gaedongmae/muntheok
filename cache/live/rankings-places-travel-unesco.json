@@ -1,0 +1,829 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": "2026-12-20",
+  "measured_at": null,
+  "generated_at": "2026-12-23T13:53:34.290Z"
+ },
+ "category": {
+  "key": "places-travel-unesco",
+  "name_ko": "유네스코 유산",
+  "name_en": "UNESCO Sites",
+  "name_ja": "世界遺産",
+  "level": 3,
+  "geo_mode": null
+ },
+ "week_start": "2026-12-20",
+ "previous_week": "2026-12-13",
+ "methodology_version": "7.2",
+ "total": 168,
+ "offset": 0,
+ "rankings": [
+  {
+   "id": "4e1f29d4-36f8-4618-af7b-26564d26cf36",
+   "slug": "제주-화산섬과-용암동굴",
+   "name": "제주 화산섬과 용암동굴",
+   "rank": 1,
+   "score": 105.7591,
+   "previous_rank": 1
+  },
+  {
+   "id": "2a5b8c5e-85df-4a82-9260-09b82e940307",
+   "slug": "경주-역사유적지구",
+   "name": "경주 역사유적지구",
+   "rank": 2,
+   "score": 89.4414,
+   "previous_rank": 3
+  },
+  {
+   "id": "4a83ff6c-8b5b-4d8b-a32c-4c2da665d4bc",
+   "slug": "창덕궁",
+   "name": "창덕궁",
+   "rank": 3,
+   "score": 85.1255,
+   "previous_rank": 5
+  },
+  {
+   "id": "a591c595-7512-4883-8510-6223ad8e149d",
+   "slug": "마추픽추",
+   "name": "마추픽추",
+   "rank": 4,
+   "score": 70.981,
+   "previous_rank": 4
+  },
+  {
+   "id": "89ca9295-39b0-4c97-8518-18ae0c0324a9",
+   "slug": "수원화성",
+   "name": "수원화성",
+   "rank": 5,
+   "score": 70.8945,
+   "previous_rank": 2
+  },
+  {
+   "id": "d2f9a814-bc21-41c3-a93d-9901919b27ac",
+   "slug": "에콰도르-갈라파고스-제도",
+   "name": "에콰도르 갈라파고스 제도",
+   "rank": 6,
+   "score": 47.0216,
+   "previous_rank": 7
+  },
+  {
+   "id": "8e113331-8bff-4e83-b35e-59637d4f4e91",
+   "slug": "타지마할",
+   "name": "타지마할",
+   "rank": 7,
+   "score": 42.6656,
+   "previous_rank": 6
+  },
+  {
+   "id": "a2aca7a8-9cea-4107-a455-2c296c9ea9f7",
+   "slug": "옐로스톤-국립공원",
+   "name": "옐로스톤 국립공원",
+   "rank": 8,
+   "score": 41.6035,
+   "previous_rank": 11
+  },
+  {
+   "id": "c2f228bd-2ffe-4ecf-b34c-7c21511a2242",
+   "slug": "요르단-페트라",
+   "name": "요르단 페트라",
+   "rank": 9,
+   "score": 39.5095,
+   "previous_rank": 9
+  },
+  {
+   "id": "2e12b95e-2246-4e4a-bf59-93ee0d32f511",
+   "slug": "플리트비체-호수-국립공원",
+   "name": "플리트비체 호수 국립공원",
+   "rank": 10,
+   "score": 36.4672,
+   "previous_rank": 10
+  },
+  {
+   "id": "9c0a1f12-2dc3-4e20-a543-565ad3c2a4cb",
+   "slug": "세렝게티-국립공원",
+   "name": "세렝게티 국립공원",
+   "rank": 11,
+   "score": 33.4141,
+   "previous_rank": 12
+  },
+  {
+   "id": "0e25838f-cf7d-4a20-ba8f-0267849e37d3",
+   "slug": "종묘",
+   "name": "종묘",
+   "rank": 12,
+   "score": 33.3546,
+   "previous_rank": 8
+  },
+  {
+   "id": "39d1f912-b8ae-4e8a-93ec-7bd4428d37d0",
+   "slug": "호주-그레이트-배리어-리프",
+   "name": "호주 그레이트 배리어 리프",
+   "rank": 13,
+   "score": 29.7805,
+   "previous_rank": 13
+  },
+  {
+   "id": "df0e7bb2-5d87-4d3a-bee6-8c01acd16ade",
+   "slug": "앙코르",
+   "name": "앙코르",
+   "rank": 14,
+   "score": 25.1639,
+   "previous_rank": 18
+  },
+  {
+   "id": "9841694b-0f04-4c1a-8713-74f87a674131",
+   "slug": "한국의-갯벌",
+   "name": "한국의 갯벌",
+   "rank": 15,
+   "score": 23.2785,
+   "previous_rank": 14
+  },
+  {
+   "id": "355f8738-008b-440d-9f0a-5d1013848f98",
+   "slug": "이탈리아-로마-역사-지구",
+   "name": "이탈리아 로마 역사 지구",
+   "rank": 16,
+   "score": 22.7727,
+   "previous_rank": 16
+  },
+  {
+   "id": "42a7911c-6bd8-40d6-bd24-ddb5b7e2b81d",
+   "slug": "경주",
+   "name": "경주",
+   "rank": 17,
+   "score": 21.5763,
+   "previous_rank": 17
+  },
+  {
+   "id": "36d737ee-bcea-4d16-afd4-d1c17673bb5e",
+   "slug": "석굴암",
+   "name": "석굴암",
+   "rank": 18,
+   "score": 20.139,
+   "previous_rank": 53
+  },
+  {
+   "id": "3ac3ce7a-c3e8-4344-9567-30ee1b39bea9",
+   "slug": "제주",
+   "name": "제주",
+   "rank": 19,
+   "score": 20.106,
+   "previous_rank": 15
+  },
+  {
+   "id": "7b10d5a3-933b-498a-a9b5-72bc72e9332f",
+   "slug": "불국사",
+   "name": "불국사",
+   "rank": 20,
+   "score": 18.9636,
+   "previous_rank": 65
+  },
+  {
+   "id": "37826ebd-42b0-466d-a5cc-3780423bf127",
+   "slug": "교토의-역사-유적",
+   "name": "교토의 역사 유적",
+   "rank": 21,
+   "score": 16.3901,
+   "previous_rank": 19
+  },
+  {
+   "id": "d5a52f7e-3aa8-4116-90c5-426683068297",
+   "slug": "만리장성",
+   "name": "만리장성",
+   "rank": 22,
+   "score": 15.9757,
+   "previous_rank": 21
+  },
+  {
+   "id": "0c1f04cd-0825-486b-85a5-6ad7688589a0",
+   "slug": "고창-화순-강화-고인돌-유적",
+   "name": "고창·화순·강화 고인돌 유적",
+   "rank": 23,
+   "score": 14.9003,
+   "previous_rank": 24
+  },
+  {
+   "id": "825c64ca-8291-4343-8e5d-f5e550358287",
+   "slug": "앙코르-유적",
+   "name": "앙코르 유적",
+   "rank": 24,
+   "score": 14.8817,
+   "previous_rank": 20
+  },
+  {
+   "id": "c706773a-a645-43da-a1ff-be3f5d1688c8",
+   "slug": "이구아수-국립공원",
+   "name": "이구아수 국립공원",
+   "rank": 25,
+   "score": 14.1334,
+   "previous_rank": 31
+  },
+  {
+   "id": "df35d83b-3962-48de-a306-5ec0777b2e99",
+   "slug": "ha-long-bay",
+   "name": "Ha Long Bay",
+   "rank": 26,
+   "score": 14.0891,
+   "previous_rank": 25
+  },
+  {
+   "id": "87e75603-138c-462c-a593-a085656ff326",
+   "slug": "백제역사유적지구",
+   "name": "백제역사유적지구",
+   "rank": 27,
+   "score": 13.9535,
+   "previous_rank": 26
+  },
+  {
+   "id": "20657016-effc-4235-bb73-8cfc648c77cc",
+   "slug": "킬리만자로-국립공원",
+   "name": "킬리만자로 국립공원",
+   "rank": 28,
+   "score": 13.554,
+   "previous_rank": 27
+  },
+  {
+   "id": "a4150691-15ce-43d2-ad76-7782c0c50293",
+   "slug": "가야고분군",
+   "name": "가야고분군",
+   "rank": 29,
+   "score": 13.4961,
+   "previous_rank": 22
+  },
+  {
+   "id": "97f0538d-8e51-4c57-a221-cdbfcd80f6b9",
+   "slug": "해인사-장경판전",
+   "name": "해인사 장경판전",
+   "rank": 30,
+   "score": 13.0695,
+   "previous_rank": 35
+  },
+  {
+   "id": "a8e40410-2e9d-4881-8384-4c011e297364",
+   "slug": "남한산성",
+   "name": "남한산성",
+   "rank": 31,
+   "score": 12.7857,
+   "previous_rank": 28
+  },
+  {
+   "id": "e178e75a-3ed1-4dfc-946d-765ac0585c1c",
+   "slug": "센강-유역",
+   "name": "센강 유역",
+   "rank": 32,
+   "score": 12.4137,
+   "previous_rank": 29
+  },
+  {
+   "id": "4c3ee9be-d2ee-4cd1-9d3d-d30b11e65ccf",
+   "slug": "석굴암-불국사",
+   "name": "석굴암·불국사",
+   "rank": 33,
+   "score": 11.6669,
+   "previous_rank": 23
+  },
+  {
+   "id": "295b439f-4b32-4562-b80b-bcebeced9afe",
+   "slug": "안동-하회마을",
+   "name": "안동 하회마을",
+   "rank": 34,
+   "score": 11.532,
+   "previous_rank": 75
+  },
+  {
+   "id": "96e19a21-5299-4256-8a8d-42a0fc03a390",
+   "slug": "반구천의-암각화",
+   "name": "반구천의 암각화",
+   "rank": 35,
+   "score": 10.9039,
+   "previous_rank": 41
+  },
+  {
+   "id": "8ea59341-35f1-4f32-a5aa-3ad1c9c369c7",
+   "slug": "병산서원",
+   "name": "병산서원",
+   "rank": 36,
+   "score": 10.8108,
+   "previous_rank": 76
+  },
+  {
+   "id": "ab125aa6-2508-4c9f-b48a-3e04cb8ba612",
+   "slug": "조선왕릉",
+   "name": "조선왕릉",
+   "rank": 37,
+   "score": 10.432,
+   "previous_rank": 33
+  },
+  {
+   "id": "260aafe5-9dc0-497a-9489-2f7afdfd3269",
+   "slug": "이과수-폭포",
+   "name": "이과수 폭포",
+   "rank": 38,
+   "score": 10.2391,
+   "previous_rank": 45
+  },
+  {
+   "id": "ac307dde-96a5-49a8-a5b3-d48e6372b50a",
+   "slug": "아크로폴리스",
+   "name": "아크로폴리스",
+   "rank": 39,
+   "score": 9.9245,
+   "previous_rank": 32
+  },
+  {
+   "id": "ba2ca5cf-43ea-4cdb-a215-70d6cc50631c",
+   "slug": "보로부두르",
+   "name": "보로부두르",
+   "rank": 40,
+   "score": 9.8824,
+   "previous_rank": 44
+  },
+  {
+   "id": "e3945bdf-427d-4f84-a5e2-e2aeb896b7e3",
+   "slug": "캐나다-로키-산맥-공원군",
+   "name": "캐나다 로키 산맥 공원군",
+   "rank": 41,
+   "score": 9.6541,
+   "previous_rank": 38
+  },
+  {
+   "id": "2723c8ec-0d1a-4356-975e-783ef51d00f9",
+   "slug": "일본-야쿠시마",
+   "name": "일본 야쿠시마",
+   "rank": 42,
+   "score": 9.481,
+   "previous_rank": 48
+  },
+  {
+   "id": "5e18c119-c5af-452a-9feb-63dc792afd23",
+   "slug": "공산성",
+   "name": "공산성",
+   "rank": 43,
+   "score": 8.9901,
+   "previous_rank": 72
+  },
+  {
+   "id": "ffce8e17-5a1e-4f53-b351-0abebdb51b65",
+   "slug": "성산일출봉",
+   "name": "성산일출봉",
+   "rank": 44,
+   "score": 8.2682,
+   "previous_rank": null
+  },
+  {
+   "id": "f7f166a5-0b76-4ef1-b4a3-18e9bc81a543",
+   "slug": "이탈리아-로마-rome",
+   "name": "이탈리아 로마 (Rome)",
+   "rank": 45,
+   "score": 7.7155,
+   "previous_rank": 77
+  },
+  {
+   "id": "ae4a93d9-83a5-483b-8200-472913af446e",
+   "slug": "그랜드캐니언-국립공원",
+   "name": "그랜드캐니언 국립공원",
+   "rank": 46,
+   "score": 7.523,
+   "previous_rank": 42
+  },
+  {
+   "id": "3f62affe-2e9f-4a06-830e-0af965aa20ae",
+   "slug": "빅토리아-폭포",
+   "name": "빅토리아 폭포",
+   "rank": 47,
+   "score": 7.3841,
+   "previous_rank": 37
+  },
+  {
+   "id": "9f399a80-aba5-4ad0-8ebc-924201f0f51c",
+   "slug": "한국의-서원",
+   "name": "한국의 서원",
+   "rank": 48,
+   "score": 7.3014,
+   "previous_rank": 34
+  },
+  {
+   "id": "fa0d6fd2-8b17-40d4-9f3e-eaffd5de498e",
+   "slug": "일본-교토",
+   "name": "일본 교토",
+   "rank": 49,
+   "score": 6.9483,
+   "previous_rank": 57
+  },
+  {
+   "id": "fff097cd-6711-4fb5-981f-9b3e6c585e2b",
+   "slug": "캐나다-록키산맥-공원",
+   "name": "캐나다 록키산맥 공원",
+   "rank": 50,
+   "score": 6.7958,
+   "previous_rank": 30
+  },
+  {
+   "id": "1aac09f4-b0b0-4723-b721-7cc601e532c3",
+   "slug": "아스카-후지와라-고대-수도",
+   "name": "아스카·후지와라 고대 수도",
+   "rank": 51,
+   "score": 6.7871,
+   "previous_rank": 47
+  },
+  {
+   "id": "5a07b353-6f79-4c86-845e-28217412259c",
+   "slug": "캐나다-로키산맥-국립공원",
+   "name": "캐나다 로키산맥 국립공원",
+   "rank": 52,
+   "score": 6.5744,
+   "previous_rank": 70
+  },
+  {
+   "id": "bec287f8-6ae0-4e57-953c-23c10ad928af",
+   "slug": "산사-한국의-산지승원",
+   "name": "산사, 한국의 산지승원",
+   "rank": 53,
+   "score": 6.5445,
+   "previous_rank": 49
+  },
+  {
+   "id": "cc5c5dfe-ef70-4339-9ed9-fab887eb86fe",
+   "slug": "플리트비체",
+   "name": "플리트비체",
+   "rank": 54,
+   "score": 6.4844,
+   "previous_rank": 50
+  },
+  {
+   "id": "58ae7cb9-b087-49de-b145-ce412e06f189",
+   "slug": "코모도-국립공원",
+   "name": "코모도 국립공원",
+   "rank": 55,
+   "score": 6.4314,
+   "previous_rank": 81
+  },
+  {
+   "id": "c4882b58-b288-48ef-a62f-b400e7cf78c1",
+   "slug": "베네치아와-석호",
+   "name": "베네치아와 석호",
+   "rank": 56,
+   "score": 6.1093,
+   "previous_rank": 51
+  },
+  {
+   "id": "434354e3-16b5-41d2-8909-172c5006bf74",
+   "slug": "히메지-성",
+   "name": "히메지 성",
+   "rank": 57,
+   "score": 6.0587,
+   "previous_rank": 90
+  },
+  {
+   "id": "9a3f79aa-bb4b-4c4e-a378-4f3ba0571922",
+   "slug": "불국사-석굴암",
+   "name": "불국사·석굴암",
+   "rank": 58,
+   "score": 6.0236,
+   "previous_rank": 52
+  },
+  {
+   "id": "6bb8c170-b129-48a4-86d3-1c8c2b17fdd4",
+   "slug": "쓰촨-자이언트-판다-보호구",
+   "name": "쓰촨 자이언트 판다 보호구",
+   "rank": 59,
+   "score": 5.8979,
+   "previous_rank": 73
+  },
+  {
+   "id": "4015ee2d-39a6-4bfe-a1a4-4bb15bcc503e",
+   "slug": "이탈리아-돌로미티",
+   "name": "이탈리아 돌로미티",
+   "rank": 60,
+   "score": 5.6489,
+   "previous_rank": 39
+  },
+  {
+   "id": "bd357e62-4a66-4c1a-b54b-7a17c4a828c9",
+   "slug": "해인사",
+   "name": "해인사",
+   "rank": 61,
+   "score": 5.4272,
+   "previous_rank": 56
+  },
+  {
+   "id": "9fc8ec64-81ec-4899-ab01-1240c8f438f2",
+   "slug": "바티칸-시국",
+   "name": "바티칸 시국",
+   "rank": 62,
+   "score": 4.7463,
+   "previous_rank": 58
+  },
+  {
+   "id": "e1651a66-28ad-40a5-aa5f-5b180c42b86e",
+   "slug": "서부-노르웨이-피오르",
+   "name": "서부 노르웨이 피오르",
+   "rank": 63,
+   "score": 4.6596,
+   "previous_rank": 59
+  },
+  {
+   "id": "9e99ccc7-327c-4426-abc9-254681c73cbf",
+   "slug": "올림푸스산",
+   "name": "올림푸스산",
+   "rank": 64,
+   "score": 4.622,
+   "previous_rank": 115
+  },
+  {
+   "id": "e8241315-304b-4e92-9ac4-5137e824bdb4",
+   "slug": "노르망디-상륙작전-해변",
+   "name": "노르망디 상륙작전 해변",
+   "rank": 65,
+   "score": 4.5857,
+   "previous_rank": 60
+  },
+  {
+   "id": "f2966f00-19b7-4799-883e-95711a48b258",
+   "slug": "중국-주자이거우",
+   "name": "중국 주자이거우",
+   "rank": 66,
+   "score": 4.5265,
+   "previous_rank": 54
+  },
+  {
+   "id": "5f64ce99-5a5d-4416-9ce6-f9712ea928e6",
+   "slug": "구채구-황룡",
+   "name": "구채구 & 황룡",
+   "rank": 67,
+   "score": 4.5223,
+   "previous_rank": 61
+  },
+  {
+   "id": "83fed5b7-1353-4fc3-bccf-e58562c11b80",
+   "slug": "grand-canyon",
+   "name": "Grand Canyon",
+   "rank": 68,
+   "score": 4.4695,
+   "previous_rank": 43
+  },
+  {
+   "id": "763fcaa9-bcda-4141-ba57-1642f4498112",
+   "slug": "그리스-올림포스산-일대",
+   "name": "그리스 올림포스산 일대",
+   "rank": 69,
+   "score": 4.4266,
+   "previous_rank": 64
+  },
+  {
+   "id": "efd3cbc5-ca3a-4147-8cfe-5c246b686d05",
+   "slug": "마추픽추-역사-보호구역",
+   "name": "마추픽추 역사 보호구역",
+   "rank": 70,
+   "score": 4.4196,
+   "previous_rank": 66
+  },
+  {
+   "id": "87852ee2-2786-4930-bef8-b5b232e0ee21",
+   "slug": "징더전-도자-유적",
+   "name": "징더전 도자 유적",
+   "rank": 71,
+   "score": 4.3124,
+   "previous_rank": 67
+  },
+  {
+   "id": "79d96327-2f8c-4030-a9d0-ef2a671872af",
+   "slug": "베네치아",
+   "name": "베네치아",
+   "rank": 72,
+   "score": 4.2395,
+   "previous_rank": 62
+  },
+  {
+   "id": "aedc77f8-f43f-4fa1-82d8-91cf98416e50",
+   "slug": "캐나다-로키산맥",
+   "name": "캐나다 로키산맥",
+   "rank": 73,
+   "score": 4.2312,
+   "previous_rank": 69
+  },
+  {
+   "id": "d1e035f7-c8d7-4db5-aa61-9f0d2df08c7e",
+   "slug": "프라하",
+   "name": "프라하",
+   "rank": 74,
+   "score": 4.134,
+   "previous_rank": 68
+  },
+  {
+   "id": "e52f5e38-9ba1-4f24-b3c1-c752475b0712",
+   "slug": "몽생미셸과-그-만",
+   "name": "몽생미셸과 그 만",
+   "rank": 75,
+   "score": 4.1018,
+   "previous_rank": 46
+  },
+  {
+   "id": "5c7cf22f-10f1-47d1-9ad8-1e1079a89f33",
+   "slug": "서울-창덕궁",
+   "name": "서울 창덕궁",
+   "rank": 76,
+   "score": 4,
+   "previous_rank": 40
+  },
+  {
+   "id": "11c2e665-9199-4f3a-b760-485e9d91e576",
+   "slug": "아테네",
+   "name": "아테네",
+   "rank": 77,
+   "score": 3.9226,
+   "previous_rank": 133
+  },
+  {
+   "id": "612b9459-da4c-411c-99ad-89e978cf9513",
+   "slug": "교토의-역사적-기념물",
+   "name": "교토의 역사적 기념물",
+   "rank": 78,
+   "score": 3.9012,
+   "previous_rank": 71
+  },
+  {
+   "id": "e3a054f8-633f-456c-b0d6-37cc1a2a3262",
+   "slug": "그랜드캐년-국립공원",
+   "name": "그랜드캐년 국립공원",
+   "rank": 79,
+   "score": 3.651,
+   "previous_rank": 74
+  },
+  {
+   "id": "908c1b89-dc7d-41b0-8a01-7c34a08dbe4c",
+   "slug": "짱안-경관-단지",
+   "name": "짱안 경관 단지",
+   "rank": 80,
+   "score": 3.6215,
+   "previous_rank": 101
+  },
+  {
+   "id": "220f0698-b003-43f1-816f-9d03ce50a34f",
+   "slug": "시라카미산지",
+   "name": "시라카미산지",
+   "rank": 81,
+   "score": 3.5891,
+   "previous_rank": null
+  },
+  {
+   "id": "e56beef2-bf34-435e-a730-8fa60993e44b",
+   "slug": "법주사",
+   "name": "법주사",
+   "rank": 82,
+   "score": 3.5891,
+   "previous_rank": null
+  },
+  {
+   "id": "dd64e84f-148a-467c-90a7-98d14f5f6fa2",
+   "slug": "피렌체-역사-지구",
+   "name": "피렌체 역사 지구",
+   "rank": 83,
+   "score": 3.5149,
+   "previous_rank": 78
+  },
+  {
+   "id": "d43b0ec1-fd55-448c-b5b4-cfa542326a20",
+   "slug": "시레토코",
+   "name": "시레토코",
+   "rank": 84,
+   "score": 3.504,
+   "previous_rank": 79
+  },
+  {
+   "id": "24392c61-a32e-4bc3-a656-282a2f9f1c2d",
+   "slug": "하롱베이-깟바-군도",
+   "name": "하롱베이–깟바 군도",
+   "rank": 85,
+   "score": 3.3874,
+   "previous_rank": 80
+  },
+  {
+   "id": "6aa246aa-edff-4383-9303-8478932a7651",
+   "slug": "황룡",
+   "name": "황룡",
+   "rank": 86,
+   "score": 3.3745,
+   "previous_rank": 55
+  },
+  {
+   "id": "0c25a711-a4b3-42f5-aca8-af98d8ce9f3a",
+   "slug": "제주-화산섬",
+   "name": "제주 화산섬",
+   "rank": 87,
+   "score": 3.2473,
+   "previous_rank": 139
+  },
+  {
+   "id": "71d1667a-8a66-4a94-8c9c-56459b928cc1",
+   "slug": "해남-두륜산-대흥사",
+   "name": "해남 두륜산 대흥사",
+   "rank": 88,
+   "score": 3.2337,
+   "previous_rank": null
+  },
+  {
+   "id": "86a05d86-1795-47a1-8fc1-e0af3d205484",
+   "slug": "호류지-불교-기념물",
+   "name": "호류지 불교 기념물",
+   "rank": 89,
+   "score": 3.2337,
+   "previous_rank": null
+  },
+  {
+   "id": "d66ad6b6-6d41-439a-b7b1-51f777ca824f",
+   "slug": "경복궁",
+   "name": "경복궁",
+   "rank": 90,
+   "score": 3.2157,
+   "previous_rank": null
+  },
+  {
+   "id": "43d27af0-762b-4705-a0b5-559467f8c01d",
+   "slug": "한라산",
+   "name": "한라산",
+   "rank": 91,
+   "score": 3.125,
+   "previous_rank": null
+  },
+  {
+   "id": "c7ead328-5ed6-477b-b13c-d3269507b567",
+   "slug": "보성",
+   "name": "보성",
+   "rank": 92,
+   "score": 3.125,
+   "previous_rank": 83
+  },
+  {
+   "id": "05973004-ee9c-4644-b5df-8c9d80c19f58",
+   "slug": "고창-고인돌",
+   "name": "고창 고인돌",
+   "rank": 93,
+   "score": 3.1164,
+   "previous_rank": 84
+  },
+  {
+   "id": "8a6c68a6-4811-4e7e-a0b0-bf403694592f",
+   "slug": "전남-신안",
+   "name": "전남 신안",
+   "rank": 94,
+   "score": 3.0616,
+   "previous_rank": 86
+  },
+  {
+   "id": "df4dd545-5b1c-4b33-8e43-d4221546ee0c",
+   "slug": "거문오름-용암동굴계",
+   "name": "거문오름 용암동굴계",
+   "rank": 95,
+   "score": 3.0616,
+   "previous_rank": null
+  },
+  {
+   "id": "6eda79ed-d18e-43da-9b28-9f9c9135c0de",
+   "slug": "창녕-교동과-송현동-고분군",
+   "name": "창녕 교동과 송현동 고분군",
+   "rank": 96,
+   "score": 3.0214,
+   "previous_rank": null
+  },
+  {
+   "id": "0e416368-6364-42e6-aa1e-b2300432f548",
+   "slug": "고창",
+   "name": "고창",
+   "rank": 97,
+   "score": 3.006,
+   "previous_rank": 87
+  },
+  {
+   "id": "a10242e0-058f-4e38-94b8-cbfec671fdd6",
+   "slug": "서천",
+   "name": "서천",
+   "rank": 98,
+   "score": 2.9566,
+   "previous_rank": 88
+  },
+  {
+   "id": "f41077e0-a88c-4c13-91f9-ee3f1a3971b2",
+   "slug": "카트만두-계곡",
+   "name": "카트만두 계곡",
+   "rank": 99,
+   "score": 2.9423,
+   "previous_rank": 91
+  },
+  {
+   "id": "52f673dd-89bc-4cd7-b854-afc983fa2147",
+   "slug": "서산",
+   "name": "서산",
+   "rank": 100,
+   "score": 2.9122,
+   "previous_rank": 92
+  }
+ ],
+ "_fetched_at": "2026-12-23T22:54:35+09:00",
+ "_stale_header": null
+}

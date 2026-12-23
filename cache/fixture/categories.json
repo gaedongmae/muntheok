@@ -1,0 +1,169 @@
+{
+ "meta": {
+  "generated_at": "2026-12-23T22:45:00+09:00",
+  "methodology_version": "7.2"
+ },
+ "total": 5,
+ "categories": [
+  {
+   "key": "places-travel-attractions",
+   "name_ko": "관광명소",
+   "name_en": "Travel Attractions",
+   "name_ja": null,
+   "level": 2,
+   "geo_mode": "country",
+   "parent_key": "places-travel",
+   "questions": null,
+   "regional_questions": null,
+   "brands": 667,
+   "leaders": [
+    {
+     "id": "fx-attractions-01",
+     "slug": "bukchon-hanok-village",
+     "name": "북촌한옥마을",
+     "score": 92.4
+    },
+    {
+     "id": "fx-attractions-02",
+     "slug": "national-museum-of-korea",
+     "name": "국립중앙박물관",
+     "score": 88.7
+    },
+    {
+     "id": "fx-attractions-03",
+     "slug": "gyeongbokgung-palace",
+     "name": "경복궁",
+     "score": 84.1
+    }
+   ]
+  },
+  {
+   "key": "places-travel-parks",
+   "name_ko": "국립공원",
+   "name_en": "National Parks",
+   "name_ja": null,
+   "level": 2,
+   "geo_mode": "country",
+   "parent_key": "places-travel",
+   "questions": null,
+   "regional_questions": null,
+   "brands": 125,
+   "leaders": [
+    {
+     "id": "fx-parks-01",
+     "slug": "seoul-forest",
+     "name": "서울숲",
+     "score": 76.2
+    },
+    {
+     "id": "fx-parks-02",
+     "slug": "taejongdae",
+     "name": "태종대",
+     "score": 69.4
+    },
+    {
+     "id": "fx-parks-03",
+     "slug": "seoraksan-national-park",
+     "name": "설악산 국립공원(외설악)",
+     "score": 64.8
+    }
+   ]
+  },
+  {
+   "key": "places-travel-unesco",
+   "name_ko": "유네스코",
+   "name_en": "UNESCO",
+   "name_ja": null,
+   "level": 2,
+   "geo_mode": "country",
+   "parent_key": "places-travel",
+   "questions": null,
+   "regional_questions": null,
+   "brands": 168,
+   "leaders": [
+    {
+     "id": "fx-unesco-01",
+     "slug": "seongsan-ilchulbong",
+     "name": "성산일출봉",
+     "score": 81.5
+    },
+    {
+     "id": "fx-unesco-02",
+     "slug": "hallasan",
+     "name": "한라산",
+     "score": 77.0
+    },
+    {
+     "id": "fx-unesco-03",
+     "slug": "gyeongbokgung-palace",
+     "name": "경복궁",
+     "score": 72.3
+    }
+   ]
+  },
+  {
+   "key": "places-travel-mountains",
+   "name_ko": "산",
+   "name_en": "Mountains",
+   "name_ja": null,
+   "level": 2,
+   "geo_mode": "country",
+   "parent_key": "places-travel",
+   "questions": null,
+   "regional_questions": null,
+   "brands": 235,
+   "leaders": [
+    {
+     "id": "fx-mountains-01",
+     "slug": "hallasan",
+     "name": "한라산",
+     "score": 79.8
+    },
+    {
+     "id": "fx-mountains-02",
+     "slug": "seoraksan-national-park",
+     "name": "설악산 국립공원(외설악)",
+     "score": 74.2
+    },
+    {
+     "id": "fx-mountains-03",
+     "slug": "seoraksan-cable-car",
+     "name": "설악산 케이블카",
+     "score": 61.5
+    }
+   ]
+  },
+  {
+   "key": "places-travel-islands",
+   "name_ko": "섬",
+   "name_en": "Islands",
+   "name_ja": null,
+   "level": 2,
+   "geo_mode": "country",
+   "parent_key": "places-travel",
+   "questions": null,
+   "regional_questions": null,
+   "brands": 252,
+   "leaders": [
+    {
+     "id": "fx-islands-01",
+     "slug": "nami-island",
+     "name": "남이섬",
+     "score": 83.0
+    },
+    {
+     "id": "fx-islands-02",
+     "slug": "odongdo-lighthouse",
+     "name": "오동도 등대",
+     "score": 68.7
+    },
+    {
+     "id": "fx-islands-03",
+     "slug": "seongsan-ilchulbong",
+     "name": "성산일출봉",
+     "score": 63.4
+    }
+   ]
+  }
+ ]
+}

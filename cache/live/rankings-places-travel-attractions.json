@@ -1,0 +1,829 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": "2026-12-20",
+  "measured_at": null,
+  "generated_at": "2026-12-23T13:53:32.370Z"
+ },
+ "category": {
+  "key": "places-travel-attractions",
+  "name_ko": "관광 명소",
+  "name_en": "Tourist Attractions",
+  "name_ja": "観光名所・観光スポット",
+  "level": 3,
+  "geo_mode": null
+ },
+ "week_start": "2026-12-20",
+ "previous_week": "2026-12-13",
+ "methodology_version": "7.2",
+ "total": 667,
+ "offset": 0,
+ "rankings": [
+  {
+   "id": "aba69857-9d44-4e00-bfaf-ca7798e63a50",
+   "slug": "n서울타워",
+   "name": "N서울타워",
+   "rank": 1,
+   "score": 122.0321,
+   "previous_rank": 1
+  },
+  {
+   "id": "eeed9687-8dec-4691-80a3-43decf81d1bc",
+   "slug": "국립중앙박물관",
+   "name": "국립중앙박물관",
+   "rank": 2,
+   "score": 90.8336,
+   "previous_rank": 2
+  },
+  {
+   "id": "a5e414a0-816d-4e39-b451-09bb9d773aca",
+   "slug": "서울숲",
+   "name": "서울숲",
+   "rank": 3,
+   "score": 80.696,
+   "previous_rank": 5
+  },
+  {
+   "id": "3257cef7-f0f6-4822-ae03-37c3318ad9b7",
+   "slug": "서울식물원",
+   "name": "서울식물원",
+   "rank": 4,
+   "score": 72.0068,
+   "previous_rank": 4
+  },
+  {
+   "id": "0c666fbf-7513-459f-9c8e-e3af68121eb8",
+   "slug": "에펠탑",
+   "name": "에펠탑",
+   "rank": 5,
+   "score": 71.0689,
+   "previous_rank": 3
+  },
+  {
+   "id": "2229939b-08aa-4e48-992e-ae7831694857",
+   "slug": "별마당-도서관-starfield-library",
+   "name": "별마당 도서관 (Starfield Library)",
+   "rank": 6,
+   "score": 66.3758,
+   "previous_rank": 7
+  },
+  {
+   "id": "d66ad6b6-6d41-439a-b7b1-51f777ca824f",
+   "slug": "경복궁",
+   "name": "경복궁",
+   "rank": 7,
+   "score": 55.47,
+   "previous_rank": 6
+  },
+  {
+   "id": "eff253fb-28cd-4c22-8bb1-2162b92d28ae",
+   "slug": "낙산공원",
+   "name": "낙산공원",
+   "rank": 8,
+   "score": 54.3151,
+   "previous_rank": 8
+  },
+  {
+   "id": "e24861cf-f499-4a58-8447-f9c241af2e64",
+   "slug": "로마-콜로세움",
+   "name": "로마 콜로세움",
+   "rank": 9,
+   "score": 50.4909,
+   "previous_rank": 9
+  },
+  {
+   "id": "8e113331-8bff-4e83-b35e-59637d4f4e91",
+   "slug": "타지마할",
+   "name": "타지마할",
+   "rank": 10,
+   "score": 50.336,
+   "previous_rank": 11
+  },
+  {
+   "id": "3ac3ce7a-c3e8-4344-9567-30ee1b39bea9",
+   "slug": "제주",
+   "name": "제주",
+   "rank": 11,
+   "score": 49.5247,
+   "previous_rank": 15
+  },
+  {
+   "id": "d5a52f7e-3aa8-4116-90c5-426683068297",
+   "slug": "만리장성",
+   "name": "만리장성",
+   "rank": 12,
+   "score": 48.0643,
+   "previous_rank": 10
+  },
+  {
+   "id": "6b24e944-ffbc-4b05-906d-be536a14bf26",
+   "slug": "전주-한옥마을",
+   "name": "전주 한옥마을",
+   "rank": 13,
+   "score": 47.6979,
+   "previous_rank": 20
+  },
+  {
+   "id": "87e1558f-192b-459b-bce9-d8d45dd73de4",
+   "slug": "코엑스-아쿠아리움",
+   "name": "코엑스 아쿠아리움",
+   "rank": 14,
+   "score": 47.6299,
+   "previous_rank": 12
+  },
+  {
+   "id": "42a7911c-6bd8-40d6-bd24-ddb5b7e2b81d",
+   "slug": "경주",
+   "name": "경주",
+   "rank": 15,
+   "score": 45.805,
+   "previous_rank": 17
+  },
+  {
+   "id": "bdbd5833-09c8-486d-94d5-c20a6133b151",
+   "slug": "동궁과-월지",
+   "name": "동궁과 월지",
+   "rank": 16,
+   "score": 43.0928,
+   "previous_rank": 13
+  },
+  {
+   "id": "39a9f475-fcce-4df9-a523-b28c4f2d5304",
+   "slug": "자유의-여신상",
+   "name": "자유의 여신상",
+   "rank": 17,
+   "score": 41.8126,
+   "previous_rank": 18
+  },
+  {
+   "id": "a286d3b1-6462-4e1b-bc50-c878b3a99508",
+   "slug": "ddp",
+   "name": "DDP",
+   "rank": 18,
+   "score": 41.7917,
+   "previous_rank": 14
+  },
+  {
+   "id": "e1bc2ce2-b4a4-4b6d-ae4e-28647c06b063",
+   "slug": "대릉원",
+   "name": "대릉원",
+   "rank": 19,
+   "score": 41.6901,
+   "previous_rank": 16
+  },
+  {
+   "id": "73cac8f4-dabe-43fe-b3d0-1667a26eb41b",
+   "slug": "부산",
+   "name": "부산",
+   "rank": 20,
+   "score": 41.6772,
+   "previous_rank": 19
+  },
+  {
+   "id": "9efdd6f0-1d0e-48cd-a6f8-077237895561",
+   "slug": "북촌-한옥마을",
+   "name": "북촌 한옥마을",
+   "rank": 21,
+   "score": 40.5388,
+   "previous_rank": 21
+  },
+  {
+   "id": "a591c595-7512-4883-8510-6223ad8e149d",
+   "slug": "마추픽추",
+   "name": "마추픽추",
+   "rank": 22,
+   "score": 36.4196,
+   "previous_rank": 25
+  },
+  {
+   "id": "1962b4b3-5edd-4344-916c-836d7f1a0e3a",
+   "slug": "해운대",
+   "name": "해운대",
+   "rank": 23,
+   "score": 35.729,
+   "previous_rank": 23
+  },
+  {
+   "id": "b93ad9fd-4421-4531-9c00-037331ef4715",
+   "slug": "청계천",
+   "name": "청계천",
+   "rank": 24,
+   "score": 34.8351,
+   "previous_rank": 22
+  },
+  {
+   "id": "0445ac63-d106-45e5-a2e2-0295370c16ae",
+   "slug": "여의도-더현대-서울",
+   "name": "여의도 더현대 서울",
+   "rank": 25,
+   "score": 34.6005,
+   "previous_rank": 24
+  },
+  {
+   "id": "ffce8e17-5a1e-4f53-b351-0abebdb51b65",
+   "slug": "성산일출봉",
+   "name": "성산일출봉",
+   "rank": 26,
+   "score": 32.1464,
+   "previous_rank": 29
+  },
+  {
+   "id": "0dcebad8-2fb8-44f8-9a94-99c71bf3a382",
+   "slug": "강릉",
+   "name": "강릉",
+   "rank": 27,
+   "score": 31.5335,
+   "previous_rank": 41
+  },
+  {
+   "id": "e868d831-f979-48d0-8ed6-45a8c4e5bab3",
+   "slug": "코엑스-쇼핑몰",
+   "name": "코엑스 (쇼핑몰)",
+   "rank": 28,
+   "score": 31.3442,
+   "previous_rank": 28
+  },
+  {
+   "id": "7b10d5a3-933b-498a-a9b5-72bc72e9332f",
+   "slug": "불국사",
+   "name": "불국사",
+   "rank": 29,
+   "score": 30.92,
+   "previous_rank": 32
+  },
+  {
+   "id": "224d4292-07bf-4ab9-8c33-563aa36de05f",
+   "slug": "황리단길",
+   "name": "황리단길",
+   "rank": 30,
+   "score": 28.1661,
+   "previous_rank": 27
+  },
+  {
+   "id": "03042b6b-adf2-4364-8359-21a7c2bc387d",
+   "slug": "롯데월드-어드벤처",
+   "name": "롯데월드 어드벤처",
+   "rank": 31,
+   "score": 27.6837,
+   "previous_rank": 26
+  },
+  {
+   "id": "ee30bfb2-8dd0-43e3-a4fe-c19d614af841",
+   "slug": "첨성대",
+   "name": "첨성대",
+   "rank": 32,
+   "score": 26.4529,
+   "previous_rank": 39
+  },
+  {
+   "id": "6c6d988d-738b-437a-b6c9-d101e40d35ee",
+   "slug": "광안대교",
+   "name": "광안대교",
+   "rank": 33,
+   "score": 26.446,
+   "previous_rank": 33
+  },
+  {
+   "id": "8b2eb074-c88f-4b4b-963e-38ff49564d9e",
+   "slug": "국립현대미술관-서울",
+   "name": "국립현대미술관 서울",
+   "rank": 34,
+   "score": 25.0286,
+   "previous_rank": 36
+  },
+  {
+   "id": "27c9b419-0128-45ef-9b24-6476bae9a3d7",
+   "slug": "광안리",
+   "name": "광안리",
+   "rank": 35,
+   "score": 24.1973,
+   "previous_rank": 43
+  },
+  {
+   "id": "af3ac16e-e834-440b-a1d6-2b6897f10b32",
+   "slug": "앙코르-와트",
+   "name": "앙코르 와트",
+   "rank": 36,
+   "score": 23.5601,
+   "previous_rank": 30
+  },
+  {
+   "id": "5a3647ab-80e3-4a4e-8c41-919e6407069a",
+   "slug": "감천문화마을",
+   "name": "감천문화마을",
+   "rank": 37,
+   "score": 21.8755,
+   "previous_rank": 31
+  },
+  {
+   "id": "d8550a5f-a1f7-4e33-b2ee-306488373e65",
+   "slug": "반포한강공원",
+   "name": "반포한강공원",
+   "rank": 38,
+   "score": 21.6719,
+   "previous_rank": 37
+  },
+  {
+   "id": "ec6eebc6-866d-4ca0-985a-d8c99f5b7c32",
+   "slug": "서울",
+   "name": "서울",
+   "rank": 39,
+   "score": 21.505,
+   "previous_rank": 35
+  },
+  {
+   "id": "4f7a2e30-52c4-4ee9-88f9-62ec2f92681a",
+   "slug": "성수동-카페거리",
+   "name": "성수동 카페거리",
+   "rank": 40,
+   "score": 21.0062,
+   "previous_rank": 53
+  },
+  {
+   "id": "8218ae03-485b-4e8b-bd47-ba8b49c924f3",
+   "slug": "고수동굴",
+   "name": "고수동굴",
+   "rank": 41,
+   "score": 19.6201,
+   "previous_rank": 87
+  },
+  {
+   "id": "4de3a89c-acf3-467a-a39d-05483f50acbd",
+   "slug": "블루라인파크",
+   "name": "블루라인파크",
+   "rank": 42,
+   "score": 18.8387,
+   "previous_rank": 38
+  },
+  {
+   "id": "d8eb599f-0c96-4782-8f5c-ad489b1ace8b",
+   "slug": "광안리-해수욕장",
+   "name": "광안리 해수욕장",
+   "rank": 43,
+   "score": 18.56,
+   "previous_rank": 34
+  },
+  {
+   "id": "41038243-8b48-465d-9e23-f38b5f77a172",
+   "slug": "서울스카이-전망대",
+   "name": "서울스카이 전망대",
+   "rank": 44,
+   "score": 18.3454,
+   "previous_rank": 66
+  },
+  {
+   "id": "4fe9c5f4-8a68-4c53-834a-f46b0fa2c775",
+   "slug": "속초",
+   "name": "속초",
+   "rank": 45,
+   "score": 18.2408,
+   "previous_rank": 68
+  },
+  {
+   "id": "0d42bb8e-0439-430c-a1f0-531dc1e80ad3",
+   "slug": "덕수궁-돌담길",
+   "name": "덕수궁 돌담길",
+   "rank": 46,
+   "score": 18.2252,
+   "previous_rank": 61
+  },
+  {
+   "id": "83fed5b7-1353-4fc3-bccf-e58562c11b80",
+   "slug": "grand-canyon",
+   "name": "Grand Canyon",
+   "rank": 47,
+   "score": 17.99,
+   "previous_rank": 54
+  },
+  {
+   "id": "a63555c0-90ef-4bd6-914a-688d837885ba",
+   "slug": "성수동",
+   "name": "성수동",
+   "rank": 48,
+   "score": 17.8801,
+   "previous_rank": 40
+  },
+  {
+   "id": "c8a5c350-b8ce-4a55-8599-e939ee6b4590",
+   "slug": "이집트의-피라미드와-스핑크스-기자-네크로폴리스",
+   "name": "이집트의 피라미드와 스핑크스 (기자 네크로폴리스)",
+   "rank": 49,
+   "score": 17.6469,
+   "previous_rank": 49
+  },
+  {
+   "id": "7edf54fc-b201-4ac0-baf1-13dc3401718d",
+   "slug": "sydney-opera-house-2",
+   "name": "Sydney Opera House",
+   "rank": 50,
+   "score": 17.2509,
+   "previous_rank": 46
+  },
+  {
+   "id": "59a1ffcb-0cad-4820-8632-6a00f78982aa",
+   "slug": "남이섬",
+   "name": "남이섬",
+   "rank": 51,
+   "score": 17.0113,
+   "previous_rank": 47
+  },
+  {
+   "id": "32d1ea55-a175-42d9-99f8-6dd507a0d62f",
+   "slug": "전주",
+   "name": "전주",
+   "rank": 52,
+   "score": 16.2699,
+   "previous_rank": 80
+  },
+  {
+   "id": "9280f3ae-cd16-4d34-936d-e9097191a840",
+   "slug": "코엑스몰",
+   "name": "코엑스몰",
+   "rank": 53,
+   "score": 16.1375,
+   "previous_rank": 58
+  },
+  {
+   "id": "7fd137fe-55b2-4f41-a547-cf1eda8940b0",
+   "slug": "yeosu-night-sea",
+   "name": "Yeosu Night Sea",
+   "rank": 54,
+   "score": 16.091,
+   "previous_rank": 57
+  },
+  {
+   "id": "697b61fc-eb2f-40fa-92b3-01ccc623f2eb",
+   "slug": "응봉산",
+   "name": "응봉산",
+   "rank": 55,
+   "score": 15.8052,
+   "previous_rank": 77
+  },
+  {
+   "id": "9029e567-f6ed-4d2d-9d3b-827c7c4f85d4",
+   "slug": "에버랜드",
+   "name": "에버랜드",
+   "rank": 56,
+   "score": 15.3422,
+   "previous_rank": 63
+  },
+  {
+   "id": "c7fb40af-0db2-4f0d-95ce-76a559154b8d",
+   "slug": "송도-센트럴파크",
+   "name": "송도 센트럴파크",
+   "rank": 57,
+   "score": 15.2008,
+   "previous_rank": 42
+  },
+  {
+   "id": "3a31c0df-211e-4d2c-8415-dcdd08e37afb",
+   "slug": "덕유산",
+   "name": "덕유산",
+   "rank": 58,
+   "score": 15.0542,
+   "previous_rank": 62
+  },
+  {
+   "id": "d9152a1a-309f-48a4-993e-feb91216d804",
+   "slug": "아르떼뮤지엄-여러-지점",
+   "name": "아르떼뮤지엄 (여러 지점)",
+   "rank": 59,
+   "score": 14.9408,
+   "previous_rank": 92
+  },
+  {
+   "id": "a7fc457d-61a8-4b11-a35a-99d82818f797",
+   "slug": "순천만-습지",
+   "name": "순천만 습지",
+   "rank": 60,
+   "score": 14.4604,
+   "previous_rank": 48
+  },
+  {
+   "id": "f6287f8e-86a7-402b-a667-f8242ac8961c",
+   "slug": "롯데월드타워",
+   "name": "롯데월드타워",
+   "rank": 61,
+   "score": 14.3478,
+   "previous_rank": 67
+  },
+  {
+   "id": "ea522756-0b1c-4eb4-bcb6-d39813859678",
+   "slug": "광명동굴",
+   "name": "광명동굴",
+   "rank": 62,
+   "score": 14.3287,
+   "previous_rank": 44
+  },
+  {
+   "id": "40d8eed9-1299-4e8c-b291-789e1c46ba65",
+   "slug": "남산-케이블카",
+   "name": "남산 케이블카",
+   "rank": 63,
+   "score": 14.2727,
+   "previous_rank": 88
+  },
+  {
+   "id": "670ad0eb-51cc-47fa-b0c1-188e87bf00bb",
+   "slug": "부산-엑스-더-스카이",
+   "name": "부산 엑스 더 스카이",
+   "rank": 64,
+   "score": 14.1878,
+   "previous_rank": 134
+  },
+  {
+   "id": "da3e9e46-0697-4353-a863-a456c0c4c6f4",
+   "slug": "빛의-시어터",
+   "name": "빛의 시어터",
+   "rank": 65,
+   "score": 14.1613,
+   "previous_rank": 89
+  },
+  {
+   "id": "2bcc3455-85e5-467f-a02b-3bc2d3d52f02",
+   "slug": "사그라다-파밀리아",
+   "name": "사그라다 파밀리아",
+   "rank": 66,
+   "score": 13.9663,
+   "previous_rank": 51
+  },
+  {
+   "id": "55f3a2aa-593a-45b9-bbeb-949fc4eda3d2",
+   "slug": "서울-빛초롱-축제",
+   "name": "서울 빛초롱 축제",
+   "rank": 67,
+   "score": 13.8291,
+   "previous_rank": 75
+  },
+  {
+   "id": "94ae4eb3-ea30-4d78-91e1-e4fb2f844b62",
+   "slug": "더베이101",
+   "name": "더베이101",
+   "rank": 68,
+   "score": 13.768,
+   "previous_rank": 59
+  },
+  {
+   "id": "fe4c88b8-0811-4911-9e49-7512788aad33",
+   "slug": "서울-낙산공원-성곽길",
+   "name": "서울 낙산공원 성곽길",
+   "rank": 69,
+   "score": 13.7318,
+   "previous_rank": 273
+  },
+  {
+   "id": "82830c76-5048-41d6-83cf-112033f05546",
+   "slug": "스타필드-코엑스몰",
+   "name": "스타필드 코엑스몰",
+   "rank": 70,
+   "score": 13.7041,
+   "previous_rank": 99
+  },
+  {
+   "id": "36d737ee-bcea-4d16-afd4-d1c17673bb5e",
+   "slug": "석굴암",
+   "name": "석굴암",
+   "rank": 71,
+   "score": 13.6088,
+   "previous_rank": 55
+  },
+  {
+   "id": "4a83ff6c-8b5b-4d8b-a32c-4c2da665d4bc",
+   "slug": "창덕궁",
+   "name": "창덕궁",
+   "rank": 72,
+   "score": 13.5644,
+   "previous_rank": 76
+  },
+  {
+   "id": "02d1e6f0-775c-444b-8586-feba975eca9e",
+   "slug": "여수",
+   "name": "여수",
+   "rank": 73,
+   "score": 13.2073,
+   "previous_rank": 136
+  },
+  {
+   "id": "a99c8d3c-0072-4c5b-89d2-20efa2967843",
+   "slug": "아쿠아플라넷-제주",
+   "name": "아쿠아플라넷 제주",
+   "rank": 74,
+   "score": 13.0733,
+   "previous_rank": 56
+  },
+  {
+   "id": "1ab4e1d3-f6ac-4e2a-b496-72e91b3eaf6c",
+   "slug": "남산-공원",
+   "name": "남산 공원",
+   "rank": 75,
+   "score": 12.9008,
+   "previous_rank": 50
+  },
+  {
+   "id": "2983b9c5-13a7-48a9-832d-b2f5226cd435",
+   "slug": "서울공예박물관",
+   "name": "서울공예박물관",
+   "rank": 76,
+   "score": 12.8326,
+   "previous_rank": 123
+  },
+  {
+   "id": "0470c8f2-9055-4c83-8dcf-12ff8debfa67",
+   "slug": "국립과천과학관",
+   "name": "국립과천과학관",
+   "rank": 77,
+   "score": 12.8146,
+   "previous_rank": 86
+  },
+  {
+   "id": "fbc6b3c8-e90c-4fb9-a5e5-9ec179fa8f09",
+   "slug": "안목해변",
+   "name": "안목해변",
+   "rank": 78,
+   "score": 12.7486,
+   "previous_rank": 73
+  },
+  {
+   "id": "6f7e3c01-288b-48fd-b8bd-555700bd56f6",
+   "slug": "부산-태종대",
+   "name": "부산 태종대",
+   "rank": 79,
+   "score": 12.7362,
+   "previous_rank": 64
+  },
+  {
+   "id": "71db65f2-ae56-4c70-a1c9-7c71efecec64",
+   "slug": "서울시립미술관-본관",
+   "name": "서울시립미술관 본관",
+   "rank": 80,
+   "score": 12.6284,
+   "previous_rank": 45
+  },
+  {
+   "id": "c2f228bd-2ffe-4ecf-b34c-7c21511a2242",
+   "slug": "요르단-페트라",
+   "name": "요르단 페트라",
+   "rank": 81,
+   "score": 12.4613,
+   "previous_rank": 65
+  },
+  {
+   "id": "d3dee7b1-1cca-40ef-ab2d-625bfe43cc3d",
+   "slug": "안목해변-커피거리",
+   "name": "안목해변 커피거리",
+   "rank": 82,
+   "score": 12.3361,
+   "previous_rank": 131
+  },
+  {
+   "id": "942dc236-2d26-4867-b663-5105ea051252",
+   "slug": "도담삼봉",
+   "name": "도담삼봉",
+   "rank": 83,
+   "score": 11.9706,
+   "previous_rank": 98
+  },
+  {
+   "id": "ca1a97e1-18ae-4175-b3b3-c44e3ebf664f",
+   "slug": "흰여울문화마을",
+   "name": "흰여울문화마을",
+   "rank": 84,
+   "score": 11.9536,
+   "previous_rank": 107
+  },
+  {
+   "id": "1cc94e02-0815-4453-a24b-a8156b5a15b1",
+   "slug": "오동도",
+   "name": "오동도",
+   "rank": 85,
+   "score": 11.9339,
+   "previous_rank": 90
+  },
+  {
+   "id": "6f6aab20-52d1-4a83-bca1-fe68ed0048ea",
+   "slug": "스핑크스",
+   "name": "스핑크스",
+   "rank": 86,
+   "score": 11.923,
+   "previous_rank": 105
+  },
+  {
+   "id": "cf170eb8-685e-485d-aedd-8f41961ecae9",
+   "slug": "단양-만천하스카이워크",
+   "name": "단양 만천하스카이워크",
+   "rank": 87,
+   "score": 11.9159,
+   "previous_rank": 116
+  },
+  {
+   "id": "89ca9295-39b0-4c97-8518-18ae0c0324a9",
+   "slug": "수원화성",
+   "name": "수원화성",
+   "rank": 88,
+   "score": 11.9078,
+   "previous_rank": 74
+  },
+  {
+   "id": "43d27af0-762b-4705-a0b5-559467f8c01d",
+   "slug": "한라산",
+   "name": "한라산",
+   "rank": 89,
+   "score": 11.6857,
+   "previous_rank": 81
+  },
+  {
+   "id": "2c101222-c23e-4310-bf64-cfc8b9f612fb",
+   "slug": "여수해상케이블카",
+   "name": "여수해상케이블카",
+   "rank": 90,
+   "score": 11.5526,
+   "previous_rank": 109
+  },
+  {
+   "id": "366035b4-1c93-4bd1-ada6-86285bce038c",
+   "slug": "농촌테마파크",
+   "name": "농촌테마파크",
+   "rank": 91,
+   "score": 11.5,
+   "previous_rank": 94
+  },
+  {
+   "id": "b6f614cb-7524-4a55-9c30-9dc50eef08ab",
+   "slug": "평창",
+   "name": "평창",
+   "rank": 92,
+   "score": 11.4477,
+   "previous_rank": 445
+  },
+  {
+   "id": "ad71975e-4bc8-4127-bc28-9a2d96e84186",
+   "slug": "남산골-한옥마을",
+   "name": "남산골 한옥마을",
+   "rank": 93,
+   "score": 11.0806,
+   "previous_rank": 121
+  },
+  {
+   "id": "2ee93fb2-3f8d-43f4-8c45-ad7a2f8c345c",
+   "slug": "설악산",
+   "name": "설악산",
+   "rank": 94,
+   "score": 11.0747,
+   "previous_rank": 120
+  },
+  {
+   "id": "fa3eb4d7-1552-4c99-89d8-112d3ef04356",
+   "slug": "제주-협재해수욕장",
+   "name": "제주 협재해수욕장",
+   "rank": 95,
+   "score": 10.6682,
+   "previous_rank": 112
+  },
+  {
+   "id": "55fe6588-c6fb-4f48-9e95-1acbc06b05da",
+   "slug": "대전-오월드",
+   "name": "대전 오월드",
+   "rank": 96,
+   "score": 10.6426,
+   "previous_rank": 190
+  },
+  {
+   "id": "7e47acaa-efe0-4f66-89d4-166ccd4d102c",
+   "slug": "익선동-한옥거리",
+   "name": "익선동 한옥거리",
+   "rank": 97,
+   "score": 10.4609,
+   "previous_rank": 84
+  },
+  {
+   "id": "5340a79a-c5a4-4cdd-a40a-a876842ae622",
+   "slug": "부산-해운대해수욕장",
+   "name": "부산 해운대해수욕장",
+   "rank": 98,
+   "score": 10.4585,
+   "previous_rank": 82
+  },
+  {
+   "id": "0a00d1d6-6f66-45d5-8feb-14ccc9e88719",
+   "slug": "순천만국가정원",
+   "name": "순천만국가정원",
+   "rank": 99,
+   "score": 10.27,
+   "previous_rank": 72
+  },
+  {
+   "id": "40f36995-d29c-48f9-ba20-25a70ca8af46",
+   "slug": "윤중로-벚꽃길",
+   "name": "윤중로 벚꽃길",
+   "rank": 100,
+   "score": 10.2127,
+   "previous_rank": 93
+  }
+ ],
+ "_fetched_at": "2026-12-23T22:54:33+09:00",
+ "_stale_header": null
+}

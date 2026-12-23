@@ -1,0 +1,209 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": null,
+  "measured_at": null,
+  "generated_at": "2026-12-23T13:52:52.596Z"
+ },
+ "category": {
+  "key": "places-travel-unesco",
+  "name_ko": "유네스코 유산",
+  "name_en": "UNESCO Sites",
+  "name_ja": "世界遺産",
+  "level": 3,
+  "geo_mode": null,
+  "priority": null,
+  "t": "place"
+ },
+ "total": 5,
+ "questions": [
+  {
+   "id": "bc512f78-3805-400e-91d6-b9cd574904c2",
+   "slug": "unesco-world-heritage-sites-visit-ko",
+   "text": "가볼 만한 최고의 유네스코 세계유산은?",
+   "intent": null,
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 100,
+    "search_component": 100,
+    "estimate_component": 100,
+    "basis": "combined",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": {
+    "naver_pc": 0,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-12-09T04:31:21.975+00:00"
+   },
+   "estimates": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 1
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 1
+    }
+   ],
+   "first_measured_week": "2026-05-17",
+   "weeks_measured": 13,
+   "gate": null
+  },
+  {
+   "id": "29f78efe-e43b-43cb-9f20-720e42248539",
+   "slug": "travel-unesco-best-general",
+   "text": "국내 유네스코 세계유산 중에 가볼 만한 곳 추천해 줘",
+   "intent": "best",
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 25,
+    "search_component": null,
+    "estimate_component": 25,
+    "basis": "estimate_only",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": null,
+   "estimates": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 3
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 3
+    }
+   ],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9,
+   "gate": null
+  },
+  {
+   "id": "7b770a7d-2e6c-4519-aaed-1e9e65a7dadb",
+   "slug": "travel-unesco-best-general-2",
+   "text": "유네스코 자연유산 중에 가볼 만한 곳 어디야?",
+   "intent": "best",
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 25,
+    "search_component": null,
+    "estimate_component": 25,
+    "basis": "estimate_only",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": null,
+   "estimates": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 3
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 3
+    }
+   ],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9,
+   "gate": null
+  },
+  {
+   "id": "8d5aae0e-4c0b-47ef-9280-77bec6602ac6",
+   "slug": "unesco-sites-history-lovers-ko",
+   "text": "역사 애호가에게 가장 좋은 유네스코 유산은?",
+   "intent": null,
+   "topic": null,
+   "region_id": null,
+   "status": "retired",
+   "retired_at": "2026-10-23T01:39:08.087+00:00",
+   "replaced_by": "travel-unesco-best-general-2",
+   "rank": {
+    "score": 50,
+    "search_component": 50,
+    "estimate_component": 50,
+    "basis": "combined",
+    "computed_at": "2026-10-22T06:04:52.502+00:00"
+   },
+   "signals": {
+    "naver_pc": 0,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-10-22T03:20:53.238+00:00"
+   },
+   "estimates": [
+    {
+     "model_id": "google/gemini-3.6-flash",
+     "rank": 2
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 2
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 2
+    }
+   ],
+   "first_measured_week": "2026-05-17",
+   "weeks_measured": 5,
+   "gate": null
+  },
+  {
+   "id": "657b39bd-5c40-4919-8273-1b0db5856343",
+   "slug": "heritage-sites-culturally-significant-ko",
+   "text": "문화적으로 가장 의미 있는 유산지는?",
+   "intent": null,
+   "topic": null,
+   "region_id": null,
+   "status": "retired",
+   "retired_at": "2026-10-23T01:39:08.087+00:00",
+   "replaced_by": "travel-unesco-best-general",
+   "rank": {
+    "score": 25,
+    "search_component": 50,
+    "estimate_component": 0,
+    "basis": "combined",
+    "computed_at": "2026-10-22T06:04:52.502+00:00"
+   },
+   "signals": {
+    "naver_pc": 0,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-10-22T03:20:53.237+00:00"
+   },
+   "estimates": [
+    {
+     "model_id": "google/gemini-3.6-flash",
+     "rank": 3
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 3
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 3
+    }
+   ],
+   "first_measured_week": "2026-05-17",
+   "weeks_measured": 4,
+   "gate": null
+  }
+ ],
+ "_fetched_at": "2026-12-23T22:52:52+09:00"
+}

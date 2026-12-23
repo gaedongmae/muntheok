@@ -1,0 +1,221 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": null,
+  "measured_at": null,
+  "generated_at": "2026-12-23T13:52:53.337Z"
+ },
+ "category": {
+  "key": "places-travel-mountains",
+  "name_ko": "산 및 등산로",
+  "name_en": "Mountains & Trails",
+  "name_ja": "山・登山",
+  "level": 3,
+  "geo_mode": null,
+  "priority": null,
+  "t": "place"
+ },
+ "total": 5,
+ "questions": [
+  {
+   "id": "a30ca9e6-8be3-4f06-b3da-34200652d625",
+   "slug": "mountains-hiking-ko",
+   "text": "등산하기 가장 좋은 산은 어디인가?",
+   "intent": null,
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 87.5,
+    "search_component": 100,
+    "estimate_component": 75,
+    "basis": "combined",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": {
+    "naver_pc": 3,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-12-09T04:30:10.701+00:00"
+   },
+   "estimates": [
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "rank": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 2
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 3
+    }
+   ],
+   "first_measured_week": "2026-05-17",
+   "weeks_measured": 13,
+   "gate": null
+  },
+  {
+   "id": "8d585a27-c918-4f59-b381-a2978eda0e45",
+   "slug": "mountain-trails-beginners-ko",
+   "text": "초보자에게 가장 좋은 등산 코스는?",
+   "intent": null,
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 75,
+    "search_component": 50,
+    "estimate_component": 100,
+    "basis": "combined",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": {
+    "naver_pc": 3,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-12-09T04:29:06.337+00:00"
+   },
+   "estimates": [
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "rank": 2
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 3
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 1
+    }
+   ],
+   "first_measured_week": "2026-05-17",
+   "weeks_measured": 13,
+   "gate": null
+  },
+  {
+   "id": "cc8356cd-7ee0-4499-838e-7539c3c56352",
+   "slug": "travel-mountains-best-general",
+   "text": "단풍 구경하기 좋은 산 추천해 줘",
+   "intent": "best",
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 50,
+    "search_component": null,
+    "estimate_component": 50,
+    "basis": "estimate_only",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": null,
+   "estimates": [
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "rank": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 1
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 2
+    }
+   ],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9,
+   "gate": null
+  },
+  {
+   "id": "9cb0eda1-1e47-4d3e-9432-ef77f76e692e",
+   "slug": "travel-mountains-best-general-2",
+   "text": "겨울 눈꽃 산행하기 좋은 산 어디야?",
+   "intent": "best",
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 25,
+    "search_component": null,
+    "estimate_component": 25,
+    "basis": "estimate_only",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": null,
+   "estimates": [
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "rank": 5
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 4
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 4
+    }
+   ],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9,
+   "gate": null
+  },
+  {
+   "id": "7274c1a6-bd12-4cf8-9896-6c746d36edc5",
+   "slug": "hiking-destinations-breathtaking-ko",
+   "text": "경관이 가장 멋진 트레킹 명소는?",
+   "intent": null,
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 0,
+    "search_component": 0,
+    "estimate_component": 0,
+    "basis": "combined",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": {
+    "naver_pc": 0,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-12-09T04:27:02.136+00:00"
+   },
+   "estimates": [
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "rank": 3
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 5
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 5
+    }
+   ],
+   "first_measured_week": "2026-05-17",
+   "weeks_measured": 13,
+   "gate": null
+  }
+ ],
+ "_fetched_at": "2026-12-23T22:52:53+09:00"
+}

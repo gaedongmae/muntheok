@@ -1,0 +1,101 @@
+{
+ "meta": {
+  "generated_at": "2026-12-23T22:45:00+09:00",
+  "methodology_version": "7.2"
+ },
+ "category": {
+  "key": "places-travel-unesco",
+  "name_ko": "유네스코",
+  "name_en": "UNESCO",
+  "name_ja": null,
+  "level": 2,
+  "geo_mode": "country"
+ },
+ "week_start": "2026-12-20",
+ "previous_week": "2026-12-13",
+ "methodology_version": "7.2",
+ "total": 168,
+ "offset": 0,
+ "rankings": [
+  {
+   "id": "fx-unesco-01",
+   "slug": "seongsan-ilchulbong",
+   "name": "성산일출봉",
+   "rank": 1,
+   "score": 81.5,
+   "previous_rank": 1
+  },
+  {
+   "id": "fx-unesco-02",
+   "slug": "hallasan",
+   "name": "한라산",
+   "rank": 2,
+   "score": 77.0,
+   "previous_rank": 2
+  },
+  {
+   "id": "fx-unesco-03",
+   "slug": "gyeongbokgung-palace",
+   "name": "경복궁",
+   "rank": 3,
+   "score": 72.3,
+   "previous_rank": 4
+  },
+  {
+   "id": "fx-unesco-04",
+   "slug": "hwaseong-haenggung",
+   "name": "화성행궁",
+   "rank": 4,
+   "score": 66.9,
+   "previous_rank": 3
+  },
+  {
+   "id": "fx-unesco-05",
+   "slug": "jeonju-gyeonggijeon",
+   "name": "전주 경기전",
+   "rank": 5,
+   "score": 58.2,
+   "previous_rank": 6
+  },
+  {
+   "id": "fx-unesco-06",
+   "slug": "bukchon-hanok-village",
+   "name": "북촌한옥마을",
+   "rank": 6,
+   "score": 53.7,
+   "previous_rank": 5
+  },
+  {
+   "id": "fx-unesco-07",
+   "slug": "jongmyo-shrine",
+   "name": "종묘",
+   "rank": 7,
+   "score": 49.0,
+   "previous_rank": 8
+  },
+  {
+   "id": "fx-unesco-08",
+   "slug": "bulguksa-temple",
+   "name": "불국사",
+   "rank": 8,
+   "score": 44.6,
+   "previous_rank": 7
+  },
+  {
+   "id": "fx-unesco-09",
+   "slug": "seokguram-grotto",
+   "name": "석굴암",
+   "rank": 9,
+   "score": 39.8,
+   "previous_rank": 9
+  },
+  {
+   "id": "fx-unesco-10",
+   "slug": "hahoe-folk-village",
+   "name": "하회마을",
+   "rank": 10,
+   "score": 35.1,
+   "previous_rank": null
+  }
+ ]
+}

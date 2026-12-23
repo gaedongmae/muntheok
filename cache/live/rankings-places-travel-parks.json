@@ -1,0 +1,829 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": "2026-12-20",
+  "measured_at": null,
+  "generated_at": "2026-12-23T13:53:33.331Z"
+ },
+ "category": {
+  "key": "places-travel-parks",
+  "name_ko": "국립공원",
+  "name_en": "National Parks",
+  "name_ja": "国立公園",
+  "level": 3,
+  "geo_mode": null
+ },
+ "week_start": "2026-12-20",
+ "previous_week": "2026-12-13",
+ "methodology_version": "7.2",
+ "total": 125,
+ "offset": 0,
+ "rankings": [
+  {
+   "id": "a2aca7a8-9cea-4107-a455-2c296c9ea9f7",
+   "slug": "옐로스톤-국립공원",
+   "name": "옐로스톤 국립공원",
+   "rank": 1,
+   "score": 136.9635,
+   "previous_rank": 1
+  },
+  {
+   "id": "4f01fc6b-e707-43b7-9269-bdc22f858827",
+   "slug": "설악산-국립공원",
+   "name": "설악산 국립공원",
+   "rank": 2,
+   "score": 91.3118,
+   "previous_rank": 2
+  },
+  {
+   "id": "bbaac6e1-7881-4f80-9f2c-331036eefe53",
+   "slug": "지리산",
+   "name": "지리산",
+   "rank": 3,
+   "score": 87.612,
+   "previous_rank": 3
+  },
+  {
+   "id": "dd91869f-4dd2-4ce4-811a-4768dcd26bef",
+   "slug": "밴프-국립공원",
+   "name": "밴프 국립공원",
+   "rank": 4,
+   "score": 69.5078,
+   "previous_rank": 4
+  },
+  {
+   "id": "9c0a1f12-2dc3-4e20-a543-565ad3c2a4cb",
+   "slug": "세렝게티-국립공원",
+   "name": "세렝게티 국립공원",
+   "rank": 5,
+   "score": 57.9322,
+   "previous_rank": 6
+  },
+  {
+   "id": "c7e0e2cd-6d42-464d-9d77-5aae17adbb4d",
+   "slug": "토레스-델-파이네-국립공원",
+   "name": "토레스 델 파이네 국립공원",
+   "rank": 6,
+   "score": 55.0111,
+   "previous_rank": 7
+  },
+  {
+   "id": "74887a14-8ced-4e45-b343-721bbcd51486",
+   "slug": "요세미티-국립공원",
+   "name": "요세미티 국립공원",
+   "rank": 7,
+   "score": 54.5315,
+   "previous_rank": 5
+  },
+  {
+   "id": "ae4a93d9-83a5-483b-8200-472913af446e",
+   "slug": "그랜드캐니언-국립공원",
+   "name": "그랜드캐니언 국립공원",
+   "rank": 8,
+   "score": 42.4808,
+   "previous_rank": 8
+  },
+  {
+   "id": "51969a1b-e335-4bbd-9519-d976724c9c43",
+   "slug": "한려해상-국립공원",
+   "name": "한려해상 국립공원",
+   "rank": 9,
+   "score": 41.3822,
+   "previous_rank": 10
+  },
+  {
+   "id": "777aeec3-0bad-4cb7-a74d-7d9f0b9fcf34",
+   "slug": "크루거-국립공원",
+   "name": "크루거 국립공원",
+   "rank": 10,
+   "score": 39.9872,
+   "previous_rank": 9
+  },
+  {
+   "id": "e0f989c0-7e69-4b24-92ee-17f71bfd7427",
+   "slug": "피오르드랜드-국립공원",
+   "name": "피오르드랜드 국립공원",
+   "rank": 11,
+   "score": 34.5528,
+   "previous_rank": 12
+  },
+  {
+   "id": "2e12b95e-2246-4e4a-bf59-93ee0d32f511",
+   "slug": "플리트비체-호수-국립공원",
+   "name": "플리트비체 호수 국립공원",
+   "rank": 12,
+   "score": 27.5777,
+   "previous_rank": 11
+  },
+  {
+   "id": "2ee93fb2-3f8d-43f4-8c45-ad7a2f8c345c",
+   "slug": "설악산",
+   "name": "설악산",
+   "rank": 13,
+   "score": 26.5102,
+   "previous_rank": 15
+  },
+  {
+   "id": "10235e65-46ae-4a09-9b89-53ffbe7df8c4",
+   "slug": "태안해안국립공원",
+   "name": "태안해안국립공원",
+   "rank": 14,
+   "score": 24.9273,
+   "previous_rank": 14
+  },
+  {
+   "id": "c9fe68bc-3f3f-4a02-9406-b9e93c1644e3",
+   "slug": "그랜드-티턴-국립공원",
+   "name": "그랜드 티턴 국립공원",
+   "rank": 15,
+   "score": 22.4786,
+   "previous_rank": 13
+  },
+  {
+   "id": "8a9c130c-e16a-4456-9a0e-3daef2bd2826",
+   "slug": "오대산국립공원",
+   "name": "오대산국립공원",
+   "rank": 16,
+   "score": 20.5012,
+   "previous_rank": 22
+  },
+  {
+   "id": "6be85c56-7d46-4777-8e19-0f317aeff37e",
+   "slug": "요세미티",
+   "name": "요세미티",
+   "rank": 17,
+   "score": 17.6282,
+   "previous_rank": 16
+  },
+  {
+   "id": "485a0720-226e-438e-b541-385688c290fa",
+   "slug": "한라산-국립공원",
+   "name": "한라산 국립공원",
+   "rank": 18,
+   "score": 16.8426,
+   "previous_rank": 17
+  },
+  {
+   "id": "43d27af0-762b-4705-a0b5-559467f8c01d",
+   "slug": "한라산",
+   "name": "한라산",
+   "rank": 19,
+   "score": 14.4397,
+   "previous_rank": 26
+  },
+  {
+   "id": "1c60a9d7-81f2-4a30-9eee-25db8e4fd99b",
+   "slug": "캐나다-밴프-국립공원",
+   "name": "캐나다 밴프 국립공원",
+   "rank": 20,
+   "score": 14.3424,
+   "previous_rank": 21
+  },
+  {
+   "id": "161f5008-d4cd-4d55-a1df-a0bc272f7ea4",
+   "slug": "초베-국립공원",
+   "name": "초베 국립공원",
+   "rank": 21,
+   "score": 14.0307,
+   "previous_rank": 30
+  },
+  {
+   "id": "7680a696-ea42-4208-89ae-6346f4060c9a",
+   "slug": "자이언",
+   "name": "자이언",
+   "rank": 22,
+   "score": 11.397,
+   "previous_rank": 24
+  },
+  {
+   "id": "8aee0fa4-c903-4742-90ab-70103dfb1eee",
+   "slug": "란탐보르-국립공원",
+   "name": "란탐보르 국립공원",
+   "rank": 23,
+   "score": 11.226,
+   "previous_rank": 18
+  },
+  {
+   "id": "8585dccc-cfbc-4852-bb24-bb4e9ab64d35",
+   "slug": "소백산-국립공원",
+   "name": "소백산 국립공원",
+   "rank": 24,
+   "score": 10.0671,
+   "previous_rank": 33
+  },
+  {
+   "id": "9fb99f91-f79c-4a15-b82d-ddd99baa96bd",
+   "slug": "카트마이-국립공원",
+   "name": "카트마이 국립공원",
+   "rank": 25,
+   "score": 9.2115,
+   "previous_rank": 27
+  },
+  {
+   "id": "37dd7d8e-6cce-43a9-9ebf-623ad888f167",
+   "slug": "에버글레이즈-국립공원",
+   "name": "에버글레이즈 국립공원",
+   "rank": 26,
+   "score": 9.1183,
+   "previous_rank": 28
+  },
+  {
+   "id": "7ee3cdd0-29d7-4aaf-a41a-d822f2c38580",
+   "slug": "denali-national-park-and-preserve",
+   "name": "Denali National Park and Preserve",
+   "rank": 27,
+   "score": 8.9765,
+   "previous_rank": 23
+  },
+  {
+   "id": "21ffa678-140e-4a2e-b7a4-d100e2427652",
+   "slug": "글레이셔-국립공원",
+   "name": "글레이셔 국립공원",
+   "rank": 28,
+   "score": 8.6077,
+   "previous_rank": 25
+  },
+  {
+   "id": "67c9714e-981e-4bb9-8a08-4bde24aef102",
+   "slug": "소백산",
+   "name": "소백산",
+   "rank": 29,
+   "score": 8.1881,
+   "previous_rank": 31
+  },
+  {
+   "id": "1c114dbd-c1ec-41fb-af60-a272ab4df7ce",
+   "slug": "월악산-국립공원",
+   "name": "월악산 국립공원",
+   "rank": 30,
+   "score": 7.7854,
+   "previous_rank": 32
+  },
+  {
+   "id": "f290934c-b5fd-4ee2-a725-93aa9756acbb",
+   "slug": "jasper-national-park-2",
+   "name": "Jasper National Park",
+   "rank": 31,
+   "score": 7.4285,
+   "previous_rank": 19
+  },
+  {
+   "id": "cdd3ac64-8636-438b-8f05-296236bb96d6",
+   "slug": "스위스-국립공원",
+   "name": "스위스 국립공원",
+   "rank": 32,
+   "score": 7.4242,
+   "previous_rank": 45
+  },
+  {
+   "id": "eab13a47-d320-40e4-a13d-f7b2e64089df",
+   "slug": "국립공원공단",
+   "name": "국립공원공단",
+   "rank": 33,
+   "score": 7.1583,
+   "previous_rank": null
+  },
+  {
+   "id": "a7fc457d-61a8-4b11-a35a-99d82818f797",
+   "slug": "순천만-습지",
+   "name": "순천만 습지",
+   "rank": 34,
+   "score": 6.9735,
+   "previous_rank": 34
+  },
+  {
+   "id": "019fb264-3bed-4d7c-9af2-1fd35d91598b",
+   "slug": "dadohaehaesang",
+   "name": "Dadohaehaesang",
+   "rank": 35,
+   "score": 6.6561,
+   "previous_rank": 37
+  },
+  {
+   "id": "7cb94e16-89d2-483a-a0a2-aafd2a2f9895",
+   "slug": "데날리-국립공원",
+   "name": "데날리 국립공원",
+   "rank": 36,
+   "score": 6.3797,
+   "previous_rank": 67
+  },
+  {
+   "id": "c706773a-a645-43da-a1ff-be3f5d1688c8",
+   "slug": "이구아수-국립공원",
+   "name": "이구아수 국립공원",
+   "rank": 37,
+   "score": 6.2551,
+   "previous_rank": 20
+  },
+  {
+   "id": "27150239-4fa9-4c1c-a078-3fa3b6048f1b",
+   "slug": "북한산",
+   "name": "북한산",
+   "rank": 38,
+   "score": 6.1669,
+   "previous_rank": 40
+  },
+  {
+   "id": "e3a054f8-633f-456c-b0d6-37cc1a2a3262",
+   "slug": "그랜드캐년-국립공원",
+   "name": "그랜드캐년 국립공원",
+   "rank": 39,
+   "score": 6.0557,
+   "previous_rank": 42
+  },
+  {
+   "id": "630cdde3-0dbe-4396-a583-598159e91bfe",
+   "slug": "이살로-국립공원",
+   "name": "이살로 국립공원",
+   "rank": 40,
+   "score": 6.0428,
+   "previous_rank": 43
+  },
+  {
+   "id": "d0aabc97-82bb-4895-a101-6c7f0a6416e6",
+   "slug": "다도해상",
+   "name": "다도해상",
+   "rank": 41,
+   "score": 6.003,
+   "previous_rank": 44
+  },
+  {
+   "id": "3afa1b8b-778b-4d23-b659-dd17bfbba343",
+   "slug": "컨딩-국립공원",
+   "name": "컨딩 국립공원",
+   "rank": 42,
+   "score": 5.6216,
+   "previous_rank": 48
+  },
+  {
+   "id": "e9689af5-bbcb-4ace-8595-d14a5f846b1c",
+   "slug": "주왕산-국립공원",
+   "name": "주왕산 국립공원",
+   "rank": 43,
+   "score": 5.5684,
+   "previous_rank": 55
+  },
+  {
+   "id": "b5f0e69a-6f29-4e85-a978-04b289a44d36",
+   "slug": "great-smoky-mountains-national-park",
+   "name": "Great Smoky Mountains National Park",
+   "rank": 44,
+   "score": 5.5393,
+   "previous_rank": 71
+  },
+  {
+   "id": "5647485a-1065-4d7b-8357-d79ba8df4a67",
+   "slug": "월출산국립공원",
+   "name": "월출산국립공원",
+   "rank": 45,
+   "score": 5.5231,
+   "previous_rank": 61
+  },
+  {
+   "id": "52fe574a-feee-453a-9253-4171f9a20612",
+   "slug": "아치스",
+   "name": "아치스",
+   "rank": 46,
+   "score": 5.3702,
+   "previous_rank": 49
+  },
+  {
+   "id": "83fed5b7-1353-4fc3-bccf-e58562c11b80",
+   "slug": "grand-canyon",
+   "name": "Grand Canyon",
+   "rank": 47,
+   "score": 5.3193,
+   "previous_rank": 51
+  },
+  {
+   "id": "3a31c0df-211e-4d2c-8415-dcdd08e37afb",
+   "slug": "덕유산",
+   "name": "덕유산",
+   "rank": 48,
+   "score": 5.2662,
+   "previous_rank": 59
+  },
+  {
+   "id": "00b04b89-6ee3-480f-bac1-a9b5be7ec850",
+   "slug": "갈라파고스-국립공원",
+   "name": "갈라파고스 국립공원",
+   "rank": 49,
+   "score": 4.7805,
+   "previous_rank": 84
+  },
+  {
+   "id": "ed72ee53-49f1-4563-aaf2-97d37a7109ee",
+   "slug": "덕유산국립공원",
+   "name": "덕유산국립공원",
+   "rank": 50,
+   "score": 4.751,
+   "previous_rank": 56
+  },
+  {
+   "id": "6a42273e-3e96-4795-ac48-e43e7cdd1b05",
+   "slug": "사와로-국립공원",
+   "name": "사와로 국립공원",
+   "rank": 51,
+   "score": 4.7144,
+   "previous_rank": 64
+  },
+  {
+   "id": "618e1b54-4097-40ef-8d8f-94b9633d6237",
+   "slug": "다도해해상국립공원",
+   "name": "다도해해상국립공원",
+   "rank": 52,
+   "score": 4.6212,
+   "previous_rank": 41
+  },
+  {
+   "id": "15bc04e4-a6b7-4b27-b8c1-257161b2858c",
+   "slug": "치트완",
+   "name": "치트완",
+   "rank": 53,
+   "score": 4.4603,
+   "previous_rank": 58
+  },
+  {
+   "id": "bf47d18d-f68f-40e5-93c6-148a3ad1f938",
+   "slug": "영암-월출산-국립공원",
+   "name": "영암 월출산 국립공원",
+   "rank": 54,
+   "score": 4.4196,
+   "previous_rank": 29
+  },
+  {
+   "id": "a9bd208a-f55e-4fef-b7c6-fdb257acb2d4",
+   "slug": "하와이-화산-국립공원",
+   "name": "하와이 화산 국립공원",
+   "rank": 55,
+   "score": 4.2006,
+   "previous_rank": 92
+  },
+  {
+   "id": "12fe964c-4788-4010-a39b-6d0882327874",
+   "slug": "철원-dmz-생태평화공원",
+   "name": "철원 DMZ 생태평화공원",
+   "rank": 56,
+   "score": 3.8927,
+   "previous_rank": 73
+  },
+  {
+   "id": "b0733971-ed18-4787-a56a-fcb6b09b752e",
+   "slug": "로스-글래시아레스-국립공원",
+   "name": "로스 글래시아레스 국립공원",
+   "rank": 57,
+   "score": 3.8211,
+   "previous_rank": 39
+  },
+  {
+   "id": "2c372d14-13d7-4417-b309-86985b8dcc3c",
+   "slug": "로키마운틴-국립공원",
+   "name": "로키마운틴 국립공원",
+   "rank": 58,
+   "score": 3.7549,
+   "previous_rank": 112
+  },
+  {
+   "id": "5bea74ad-9044-4e30-80fc-89ef5028064d",
+   "slug": "자이언-국립공원",
+   "name": "자이언 국립공원",
+   "rank": 59,
+   "score": 3.6863,
+   "previous_rank": 50
+  },
+  {
+   "id": "53cc8f20-0596-4ecb-a18e-997bb51c7994",
+   "slug": "rocky-mountain-national-park-2",
+   "name": "Rocky Mountain National Park",
+   "rank": 60,
+   "score": 3.5891,
+   "previous_rank": 62
+  },
+  {
+   "id": "7cc81842-9d61-4273-a8b7-9ddae3263ada",
+   "slug": "태안해안",
+   "name": "태안해안",
+   "rank": 61,
+   "score": 3.5891,
+   "previous_rank": 83
+  },
+  {
+   "id": "2b7b388d-485d-469e-a4a5-3bf68233a72e",
+   "slug": "싱벨리르",
+   "name": "싱벨리르",
+   "rank": 62,
+   "score": 3.5554,
+   "previous_rank": 47
+  },
+  {
+   "id": "3048b762-7be1-46f2-a54d-5e2222557b3f",
+   "slug": "조슈아트리",
+   "name": "조슈아트리",
+   "rank": 63,
+   "score": 3.4571,
+   "previous_rank": 57
+  },
+  {
+   "id": "91a337c0-8d55-4e2c-88b9-3365b0080da5",
+   "slug": "하인리히-국립공원",
+   "name": "하인리히 국립공원",
+   "rank": 64,
+   "score": 3.2337,
+   "previous_rank": null
+  },
+  {
+   "id": "2f9e512e-8889-40d3-a407-9935f1e5be6e",
+   "slug": "엘크-아일랜드-국립공원",
+   "name": "엘크 아일랜드 국립공원",
+   "rank": 65,
+   "score": 3.1164,
+   "previous_rank": 38
+  },
+  {
+   "id": "4e1f29d4-36f8-4618-af7b-26564d26cf36",
+   "slug": "제주-화산섬과-용암동굴",
+   "name": "제주 화산섬과 용암동굴",
+   "rank": 66,
+   "score": 2.9649,
+   "previous_rank": null
+  },
+  {
+   "id": "7bbb2213-3bfe-4f53-bce3-4f36d8931ba1",
+   "slug": "라우카-국립공원",
+   "name": "라우카 국립공원",
+   "rank": 67,
+   "score": 2.9423,
+   "previous_rank": 65
+  },
+  {
+   "id": "de69b491-3527-4e6a-9b78-76bf68ff02a3",
+   "slug": "처칠-매니토바",
+   "name": "처칠 (매니토바)",
+   "rank": 68,
+   "score": 2.875,
+   "previous_rank": null
+  },
+  {
+   "id": "7d0682e1-5e9d-4166-b7b0-d0809c8ad00e",
+   "slug": "미국-알래스카",
+   "name": "미국 알래스카",
+   "rank": 69,
+   "score": 2.8167,
+   "previous_rank": null
+  },
+  {
+   "id": "1733418e-465f-4d91-820c-553152ad167b",
+   "slug": "칸하-국립공원",
+   "name": "칸하 국립공원",
+   "rank": 70,
+   "score": 2.72,
+   "previous_rank": 35
+  },
+  {
+   "id": "bbe4dd09-8211-4716-acb3-165bd70d1b3a",
+   "slug": "블루마운틴-국립공원",
+   "name": "블루마운틴 국립공원",
+   "rank": 71,
+   "score": 2.7144,
+   "previous_rank": 68
+  },
+  {
+   "id": "347cfea2-fe14-4e98-a0b7-80daf2804476",
+   "slug": "렌소이스-마라넨시스-국립공원",
+   "name": "렌소이스 마라넨시스 국립공원",
+   "rank": 72,
+   "score": 2.6713,
+   "previous_rank": 69
+  },
+  {
+   "id": "8467fed8-f3b9-406f-b6da-a8af2c7800c6",
+   "slug": "브라이스-캐니언-국립공원",
+   "name": "브라이스 캐니언 국립공원",
+   "rank": 73,
+   "score": 2.6713,
+   "previous_rank": 66
+  },
+  {
+   "id": "d07ffd5c-6f0b-464c-8fbe-d0b9b7f519c6",
+   "slug": "양밍산-국립공원",
+   "name": "양밍산 국립공원",
+   "rank": 74,
+   "score": 2.6424,
+   "previous_rank": 70
+  },
+  {
+   "id": "54969512-2cfd-4321-b233-e743a8d1e163",
+   "slug": "내장산-국립공원",
+   "name": "내장산 국립공원",
+   "rank": 75,
+   "score": 2.6254,
+   "previous_rank": 107
+  },
+  {
+   "id": "1fe9900a-7fef-4e18-af71-cab44a2e0630",
+   "slug": "글레이셔",
+   "name": "글레이셔",
+   "rank": 76,
+   "score": 2.5744,
+   "previous_rank": 53
+  },
+  {
+   "id": "7fbb5677-d206-4f23-82fb-2299c256377b",
+   "slug": "치트완-국립공원",
+   "name": "치트완 국립공원",
+   "rank": 77,
+   "score": 2.5744,
+   "previous_rank": null
+  },
+  {
+   "id": "1627e399-441b-46bf-82fc-e198a6c81e75",
+   "slug": "그레이트스모키산맥-국립공원",
+   "name": "그레이트스모키산맥 국립공원",
+   "rank": 78,
+   "score": 2.4959,
+   "previous_rank": 54
+  },
+  {
+   "id": "2f3a712f-d0ca-4ce6-9911-a06f9c13d633",
+   "slug": "테오도어-루스벨트-국립공원",
+   "name": "테오도어 루스벨트 국립공원",
+   "rank": 79,
+   "score": 2.4959,
+   "previous_rank": 52
+  },
+  {
+   "id": "54a9e44f-46be-41f5-873d-3821129459cf",
+   "slug": "쿡산",
+   "name": "쿡산",
+   "rank": 80,
+   "score": 2.4959,
+   "previous_rank": 74
+  },
+  {
+   "id": "a370047a-a039-41a2-8393-3694d252f432",
+   "slug": "테이블-마운틴-국립공원",
+   "name": "테이블 마운틴 (국립공원)",
+   "rank": 81,
+   "score": 2.4959,
+   "previous_rank": 75
+  },
+  {
+   "id": "d0cdcc90-66a1-4d89-9901-ba1e373a261c",
+   "slug": "아오라키-마운트-쿡",
+   "name": "아오라키 마운트 쿡",
+   "rank": 82,
+   "score": 2.4306,
+   "previous_rank": 77
+  },
+  {
+   "id": "08692bdf-13d4-4618-b426-546bd43fcd5e",
+   "slug": "케나이-피요르드-국립공원",
+   "name": "케나이 피요르드 국립공원",
+   "rank": 83,
+   "score": 2.4256,
+   "previous_rank": 78
+  },
+  {
+   "id": "6e82eb06-9397-4379-b2ce-6189efa9154d",
+   "slug": "시어도어-루스벨트-국립공원",
+   "name": "시어도어 루스벨트 국립공원",
+   "rank": 84,
+   "score": 2.375,
+   "previous_rank": 79
+  },
+  {
+   "id": "7fb8c45e-52a3-479c-9dfa-5cece7ba6da8",
+   "slug": "울루루-카타-주타",
+   "name": "울루루-카타 주타",
+   "rank": 85,
+   "score": 2.375,
+   "previous_rank": 36
+  },
+  {
+   "id": "bc83744c-d045-497a-a70f-206ba54acbdb",
+   "slug": "통가리로-국립공원",
+   "name": "통가리로 국립공원",
+   "rank": 86,
+   "score": 2.375,
+   "previous_rank": 82
+  },
+  {
+   "id": "4d866410-bb06-4ddb-8515-00285d9e9a8e",
+   "slug": "하léa칼라",
+   "name": "하léa칼라",
+   "rank": 87,
+   "score": 2.3268,
+   "previous_rank": null
+  },
+  {
+   "id": "8cd08cb8-5cd2-4b3c-8cbf-edbaa31449da",
+   "slug": "dmz",
+   "name": "DMZ",
+   "rank": 88,
+   "score": 2.2846,
+   "previous_rank": 86
+  },
+  {
+   "id": "a6cc35e7-8edd-402a-90c5-9f0dd8433211",
+   "slug": "에토샤",
+   "name": "에토샤",
+   "rank": 89,
+   "score": 2.2846,
+   "previous_rank": 87
+  },
+  {
+   "id": "c2f2e145-81c7-4930-8505-7e79751c53fc",
+   "slug": "스카프타펠",
+   "name": "스카프타펠",
+   "rank": 90,
+   "score": 2.2846,
+   "previous_rank": 88
+  },
+  {
+   "id": "f2300b47-a33c-488f-a4f9-eeedd0568e99",
+   "slug": "shiretoko-national-park",
+   "name": "Shiretoko National Park",
+   "rank": 91,
+   "score": 2.247,
+   "previous_rank": 46
+  },
+  {
+   "id": "007ef289-b9ea-41e1-b5eb-2d5f81a8548f",
+   "slug": "후지하코네-국립공원",
+   "name": "후지하코네 국립공원",
+   "rank": 92,
+   "score": 2.2133,
+   "previous_rank": 90
+  },
+  {
+   "id": "ce8c1f5f-3a0e-4609-a7ab-7c266b679bd7",
+   "slug": "퐁냐케방",
+   "name": "퐁냐케방",
+   "rank": 93,
+   "score": 2.1828,
+   "previous_rank": 93
+  },
+  {
+   "id": "853bd0df-096a-4ff2-affe-ac3a639eaa92",
+   "slug": "팔공산국립공원",
+   "name": "팔공산국립공원",
+   "rank": 94,
+   "score": 2.1062,
+   "previous_rank": 95
+  },
+  {
+   "id": "c130600b-5fbc-4668-8f4b-b80074652e87",
+   "slug": "서산-천수만",
+   "name": "서산 천수만",
+   "rank": 95,
+   "score": 2.1018,
+   "previous_rank": 96
+  },
+  {
+   "id": "9f1b0b84-6bd7-4fc4-a44f-d718e13197f2",
+   "slug": "한강하구",
+   "name": "한강하구",
+   "rank": 96,
+   "score": 2.0468,
+   "previous_rank": 98
+  },
+  {
+   "id": "f74f0a8f-e579-4a97-b084-63f8191f3e76",
+   "slug": "마누엘-안토니오-국립공원",
+   "name": "마누엘 안토니오 국립공원",
+   "rank": 97,
+   "score": 2.0468,
+   "previous_rank": 99
+  },
+  {
+   "id": "5f048fe8-d153-4d83-8247-bd832dfeffdc",
+   "slug": "태백산",
+   "name": "태백산",
+   "rank": 98,
+   "score": 2.0455,
+   "previous_rank": 100
+  },
+  {
+   "id": "353276e1-5ccd-4d50-8d64-51ef58a23f43",
+   "slug": "가야산국립공원",
+   "name": "가야산국립공원",
+   "rank": 99,
+   "score": 2,
+   "previous_rank": 103
+  },
+  {
+   "id": "7ebe7fd6-4122-4c57-9eb0-9d4a87c53caf",
+   "slug": "국립공원공단-예약시스템",
+   "name": "국립공원공단 예약시스템",
+   "rank": 100,
+   "score": 2,
+   "previous_rank": null
+  }
+ ],
+ "_fetched_at": "2026-12-23T22:54:34+09:00",
+ "_stale_header": null
+}

@@ -1,0 +1,25 @@
+{
+ "meta": {
+  "generated_at": "2026-12-23T22:45:00+09:00",
+  "methodology_version": "7.2"
+ },
+ "runs": [
+  {
+   "id": "fx-run-2026-12-20-national-ko",
+   "week_start": "2026-12-20",
+   "scope": "national",
+   "language": "ko",
+   "trigger_type": "weekly",
+   "status": "completed",
+   "questions_total": 2938,
+   "questions_completed": 2938,
+   "started_at": "2026-12-20T00:05:00+09:00",
+   "completed_at": "2026-12-20T04:12:00+09:00",
+   "routes": {
+    "batch": 2938,
+    "direct": 0,
+    "openrouter": 0
+   }
+  }
+ ]
+}

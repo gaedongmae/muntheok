@@ -1,0 +1,829 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": "2026-12-20",
+  "measured_at": null,
+  "generated_at": "2026-12-23T13:53:35.241Z"
+ },
+ "category": {
+  "key": "places-travel-mountains",
+  "name_ko": "산 및 등산로",
+  "name_en": "Mountains & Trails",
+  "name_ja": "山・登山",
+  "level": 3,
+  "geo_mode": null
+ },
+ "week_start": "2026-12-20",
+ "previous_week": "2026-12-13",
+ "methodology_version": "7.2",
+ "total": 235,
+ "offset": 0,
+ "rankings": [
+  {
+   "id": "2ee93fb2-3f8d-43f4-8c45-ad7a2f8c345c",
+   "slug": "설악산",
+   "name": "설악산",
+   "rank": 1,
+   "score": 172.3882,
+   "previous_rank": 1
+  },
+  {
+   "id": "fc2f45e1-798d-40e0-9be5-d238921017ae",
+   "slug": "아차산",
+   "name": "아차산",
+   "rank": 2,
+   "score": 135.3046,
+   "previous_rank": 2
+  },
+  {
+   "id": "3a31c0df-211e-4d2c-8415-dcdd08e37afb",
+   "slug": "덕유산",
+   "name": "덕유산",
+   "rank": 3,
+   "score": 107.1234,
+   "previous_rank": 5
+  },
+  {
+   "id": "27150239-4fa9-4c1c-a078-3fa3b6048f1b",
+   "slug": "북한산",
+   "name": "북한산",
+   "rank": 4,
+   "score": 106.5052,
+   "previous_rank": 3
+  },
+  {
+   "id": "43d27af0-762b-4705-a0b5-559467f8c01d",
+   "slug": "한라산",
+   "name": "한라산",
+   "rank": 5,
+   "score": 90.7859,
+   "previous_rank": 4
+  },
+  {
+   "id": "588e5ac1-4ddb-4bbe-989c-cab3c1626932",
+   "slug": "인왕산",
+   "name": "인왕산",
+   "rank": 6,
+   "score": 87.1063,
+   "previous_rank": 7
+  },
+  {
+   "id": "b6220813-4281-40be-9317-4db532d179e9",
+   "slug": "내장산",
+   "name": "내장산",
+   "rank": 7,
+   "score": 80.3816,
+   "previous_rank": 9
+  },
+  {
+   "id": "5f048fe8-d153-4d83-8247-bd832dfeffdc",
+   "slug": "태백산",
+   "name": "태백산",
+   "rank": 8,
+   "score": 76.1803,
+   "previous_rank": 8
+  },
+  {
+   "id": "bbaac6e1-7881-4f80-9f2c-331036eefe53",
+   "slug": "지리산",
+   "name": "지리산",
+   "rank": 9,
+   "score": 72.2236,
+   "previous_rank": 6
+  },
+  {
+   "id": "981a81cb-3aad-4ceb-93fb-803c548cf0f4",
+   "slug": "오대산",
+   "name": "오대산",
+   "rank": 10,
+   "score": 60.2166,
+   "previous_rank": 10
+  },
+  {
+   "id": "67c9714e-981e-4bb9-8a08-4bde24aef102",
+   "slug": "소백산",
+   "name": "소백산",
+   "rank": 11,
+   "score": 59.1616,
+   "previous_rank": 11
+  },
+  {
+   "id": "2ffaed58-bc4f-4194-abfc-8e6e55d92c21",
+   "slug": "주왕산",
+   "name": "주왕산",
+   "rank": 12,
+   "score": 57.3378,
+   "previous_rank": 12
+  },
+  {
+   "id": "be90790c-3dc2-4fa6-9e64-0d5cb3946067",
+   "slug": "관악산",
+   "name": "관악산",
+   "rank": 13,
+   "score": 39.8991,
+   "previous_rank": 13
+  },
+  {
+   "id": "0de145be-8730-4926-834d-8714ca6f604c",
+   "slug": "선자령",
+   "name": "선자령",
+   "rank": 14,
+   "score": 39.3703,
+   "previous_rank": 15
+  },
+  {
+   "id": "f110cc29-18b1-435c-a441-dfafd5f5abbb",
+   "slug": "용마산",
+   "name": "용마산",
+   "rank": 15,
+   "score": 37.267,
+   "previous_rank": 14
+  },
+  {
+   "id": "4fb4f3ef-48e6-4e11-8e8b-2d6cd34e9f85",
+   "slug": "청계산",
+   "name": "청계산",
+   "rank": 16,
+   "score": 33.7902,
+   "previous_rank": 16
+  },
+  {
+   "id": "9e843d43-6e4d-4ed0-8130-54b161dcaa48",
+   "slug": "공룡능선",
+   "name": "공룡능선",
+   "rank": 17,
+   "score": 30.9428,
+   "previous_rank": 17
+  },
+  {
+   "id": "8c267bc1-50cc-4e3c-963a-3469e3b3b757",
+   "slug": "남산",
+   "name": "남산",
+   "rank": 18,
+   "score": 28.2514,
+   "previous_rank": 20
+  },
+  {
+   "id": "56ebb283-1c55-4387-afd9-f315319cf0ca",
+   "slug": "계방산",
+   "name": "계방산",
+   "rank": 19,
+   "score": 21.6931,
+   "previous_rank": 23
+  },
+  {
+   "id": "f7df0715-dc77-4996-9c2e-bc7eecd4bc6a",
+   "slug": "함백산",
+   "name": "함백산",
+   "rank": 20,
+   "score": 18.833,
+   "previous_rank": 22
+  },
+  {
+   "id": "2ff4880c-3bb2-4f7a-8e98-e75c7f1b9dbe",
+   "slug": "도봉산",
+   "name": "도봉산",
+   "rank": 21,
+   "score": 18.5423,
+   "previous_rank": 32
+  },
+  {
+   "id": "f70c574f-d57b-4c33-9b61-452282c26bac",
+   "slug": "제주-올레길",
+   "name": "제주 올레길",
+   "rank": 22,
+   "score": 17.7059,
+   "previous_rank": 25
+  },
+  {
+   "id": "f8b7b503-c47f-41e7-a824-a9257a0850eb",
+   "slug": "네팔-히말라야-안나푸르나-코스",
+   "name": "네팔 히말라야 안나푸르나 코스",
+   "rank": 23,
+   "score": 17.25,
+   "previous_rank": 24
+  },
+  {
+   "id": "a94c4e18-2aae-4f1f-b129-cd06c90b11f6",
+   "slug": "속리산",
+   "name": "속리산",
+   "rank": 24,
+   "score": 16.5078,
+   "previous_rank": 21
+  },
+  {
+   "id": "c59196c1-8551-474d-a705-b3bcb746cf88",
+   "slug": "토레스-델-파이네-w-트레킹",
+   "name": "토레스 델 파이네 (W-트레킹)",
+   "rank": 25,
+   "score": 16.4595,
+   "previous_rank": 50
+  },
+  {
+   "id": "e84982a1-0f9a-4d79-a402-b4a522e1297d",
+   "slug": "뉴질랜드-밀포드-트랙",
+   "name": "뉴질랜드 밀포드 트랙",
+   "rank": 26,
+   "score": 16.2981,
+   "previous_rank": 26
+  },
+  {
+   "id": "116f347c-b087-43c0-86cf-719a876f4732",
+   "slug": "사패산",
+   "name": "사패산",
+   "rank": 27,
+   "score": 14.637,
+   "previous_rank": 27
+  },
+  {
+   "id": "65114e0b-6627-4ac1-b9d2-449d8afd4bdf",
+   "slug": "안나푸르나-서킷",
+   "name": "안나푸르나 서킷",
+   "rank": 28,
+   "score": 14.1531,
+   "previous_rank": 33
+  },
+  {
+   "id": "c7e0e2cd-6d42-464d-9d77-5aae17adbb4d",
+   "slug": "토레스-델-파이네-국립공원",
+   "name": "토레스 델 파이네 국립공원",
+   "rank": 29,
+   "score": 13.9431,
+   "previous_rank": 18
+  },
+  {
+   "id": "e9a19fe4-4080-41d6-9bbe-d51d3897d398",
+   "slug": "남미-파타고니아",
+   "name": "남미 파타고니아",
+   "rank": 30,
+   "score": 13.4818,
+   "previous_rank": 29
+  },
+  {
+   "id": "08d9cbef-0283-4732-acf1-f030d5447697",
+   "slug": "네팔-히말라야",
+   "name": "네팔 히말라야",
+   "rank": 31,
+   "score": 12.9968,
+   "previous_rank": 19
+  },
+  {
+   "id": "b3b0ed8c-cc65-4758-9ff5-000d2f3c1835",
+   "slug": "밀포드-사운드-밀포드-트랙",
+   "name": "밀포드 사운드 (밀포드 트랙)",
+   "rank": 32,
+   "score": 12.4283,
+   "previous_rank": 35
+  },
+  {
+   "id": "6d6d86e2-5ef3-4bf9-bd08-185f91f07902",
+   "slug": "북한산-둘레길",
+   "name": "북한산 둘레길",
+   "rank": 33,
+   "score": 12.151,
+   "previous_rank": 68
+  },
+  {
+   "id": "61bfb7f9-204e-4026-a445-31884c469d3f",
+   "slug": "발왕산",
+   "name": "발왕산",
+   "rank": 34,
+   "score": 11.4504,
+   "previous_rank": 47
+  },
+  {
+   "id": "51ed0b84-76df-4a97-b5bf-c22b0e58bc1e",
+   "slug": "울산바위-코스",
+   "name": "울산바위 코스",
+   "rank": 35,
+   "score": 10.887,
+   "previous_rank": 67
+  },
+  {
+   "id": "4df587fe-1954-4b19-8162-ea65e858d6e3",
+   "slug": "계룡산",
+   "name": "계룡산",
+   "rank": 36,
+   "score": 10.4283,
+   "previous_rank": 36
+  },
+  {
+   "id": "71e2af34-8aa1-41d9-a30d-e9636a75311e",
+   "slug": "강릉-바우길",
+   "name": "강릉 바우길",
+   "rank": 37,
+   "score": 10.0899,
+   "previous_rank": 56
+  },
+  {
+   "id": "d74f7271-aadb-44cb-8754-ea2fd508e42f",
+   "slug": "경북-영덕-블루로드",
+   "name": "경북 영덕 블루로드",
+   "rank": 38,
+   "score": 10.043,
+   "previous_rank": 71
+  },
+  {
+   "id": "473015ef-f571-49ed-b569-e3aec92523cd",
+   "slug": "철원-한탄강-주상절리길",
+   "name": "철원 한탄강 주상절리길",
+   "rank": 39,
+   "score": 9.815,
+   "previous_rank": 57
+  },
+  {
+   "id": "a6dc9937-d9bd-45ea-8952-c6c8e4d9e98f",
+   "slug": "한라산-영실-윗세오름",
+   "name": "한라산 영실~윗세오름",
+   "rank": 40,
+   "score": 9.6078,
+   "previous_rank": 42
+  },
+  {
+   "id": "170c075b-b3ac-4222-8eef-7f6104d8ee6e",
+   "slug": "북한산-둘레길-1구간-소나무숲길",
+   "name": "북한산 둘레길 1구간 (소나무숲길)",
+   "rank": 41,
+   "score": 9.2864,
+   "previous_rank": 48
+  },
+  {
+   "id": "803f4e55-d1f8-480c-874b-df0c55d359ab",
+   "slug": "남산-둘레길",
+   "name": "남산 둘레길",
+   "rank": 42,
+   "score": 9.1456,
+   "previous_rank": 34
+  },
+  {
+   "id": "9c92328f-e81e-44ea-986c-81749968f0f2",
+   "slug": "수락산",
+   "name": "수락산",
+   "rank": 43,
+   "score": 8.9718,
+   "previous_rank": 72
+  },
+  {
+   "id": "0619f049-06d7-4573-8a22-9652c4228e6c",
+   "slug": "페루-잉카-트레일",
+   "name": "페루 잉카 트레일",
+   "rank": 44,
+   "score": 8.9427,
+   "previous_rank": 28
+  },
+  {
+   "id": "d684c7fb-5907-4bc5-91f8-beb93a8fc0cb",
+   "slug": "불암산",
+   "name": "불암산",
+   "rank": 45,
+   "score": 8.9091,
+   "previous_rank": 31
+  },
+  {
+   "id": "f0992130-321a-469d-9a69-86cd4bb4fcea",
+   "slug": "서대문-안산-자락길",
+   "name": "서대문 안산 자락길",
+   "rank": 46,
+   "score": 8.7468,
+   "previous_rank": 46
+  },
+  {
+   "id": "4f01fc6b-e707-43b7-9269-bdc22f858827",
+   "slug": "설악산-국립공원",
+   "name": "설악산 국립공원",
+   "rank": 47,
+   "score": 8.7262,
+   "previous_rank": 37
+  },
+  {
+   "id": "17936f15-310c-477c-bace-f0b2a2d5a723",
+   "slug": "에베레스트-베이스캠프",
+   "name": "에베레스트 베이스캠프",
+   "rank": 48,
+   "score": 8.6452,
+   "previous_rank": 39
+  },
+  {
+   "id": "32e44b10-f2de-4a2d-94bc-6299ea2ad881",
+   "slug": "히말라야-안나푸르나-베이스캠프",
+   "name": "히말라야 안나푸르나 베이스캠프",
+   "rank": 49,
+   "score": 8.1471,
+   "previous_rank": 83
+  },
+  {
+   "id": "a8e40410-2e9d-4881-8384-4c011e297364",
+   "slug": "남한산성",
+   "name": "남한산성",
+   "rank": 50,
+   "score": 8.0873,
+   "previous_rank": 40
+  },
+  {
+   "id": "fbe85fe1-5505-4071-b819-99fe2fa80cb6",
+   "slug": "스위스-알프스",
+   "name": "스위스 알프스",
+   "rank": 51,
+   "score": 8,
+   "previous_rank": 93
+  },
+  {
+   "id": "5156f6e8-9b3c-4c56-bea3-9dd773073d8f",
+   "slug": "강원-인제-원대리-자작나무-숲",
+   "name": "강원 인제 원대리 자작나무 숲",
+   "rank": 52,
+   "score": 7.9233,
+   "previous_rank": 59
+  },
+  {
+   "id": "c992481b-b8b6-4f04-b4aa-c41b80967678",
+   "slug": "ansan-seodaemun-gu-mountain",
+   "name": "Ansan",
+   "rank": 53,
+   "score": 7.6304,
+   "previous_rank": 49
+  },
+  {
+   "id": "96f921e7-1c3b-44f2-ae8e-3fd941c7e3a1",
+   "slug": "월출산",
+   "name": "월출산",
+   "rank": 54,
+   "score": 7.2282,
+   "previous_rank": 70
+  },
+  {
+   "id": "678684bc-b938-4660-9244-e22778eb5e8d",
+   "slug": "덕적산",
+   "name": "덕적산",
+   "rank": 55,
+   "score": 7.2266,
+   "previous_rank": 52
+  },
+  {
+   "id": "b30c4148-c842-4102-8c31-266eb4225ff3",
+   "slug": "신창-풍차해안도로",
+   "name": "신창 풍차해안도로",
+   "rank": 56,
+   "score": 7.125,
+   "previous_rank": 156
+  },
+  {
+   "id": "796af3fe-ec15-40ee-93e9-dc2343e0c81d",
+   "slug": "서울-안산-자락길",
+   "name": "서울 안산 자락길",
+   "rank": 57,
+   "score": 7.0092,
+   "previous_rank": 41
+  },
+  {
+   "id": "1617ff8a-e32a-4e4b-b99e-a15bab0f317d",
+   "slug": "전북-무주-덕유산",
+   "name": "전북 무주 덕유산",
+   "rank": 58,
+   "score": 6.7487,
+   "previous_rank": 54
+  },
+  {
+   "id": "52be67e2-acf2-491b-880f-5e1fe8dbb418",
+   "slug": "부탄-드룩-패스-트레킹",
+   "name": "부탄 드룩 패스 트레킹",
+   "rank": 59,
+   "score": 6.7055,
+   "previous_rank": 58
+  },
+  {
+   "id": "8a39f1ab-89c4-48e1-9225-c4059f40a1ce",
+   "slug": "강천산",
+   "name": "강천산",
+   "rank": 60,
+   "score": 6.6387,
+   "previous_rank": 102
+  },
+  {
+   "id": "729760c5-95cf-4429-ac74-d3589bae122c",
+   "slug": "순천-남도갯길",
+   "name": "순천 남도갯길",
+   "rank": 61,
+   "score": 6.2551,
+   "previous_rank": 61
+  },
+  {
+   "id": "9a05aaa4-d3a0-42d1-b6c4-52ae1cd0ca56",
+   "slug": "남산-북측순환로",
+   "name": "남산 북측순환로",
+   "rank": 62,
+   "score": 6.25,
+   "previous_rank": 63
+  },
+  {
+   "id": "df9a09fa-6a51-468f-b5c5-0cd5d4c670de",
+   "slug": "아차산-정상까지-갔다가-같은-길로-돌아오는-코스",
+   "name": "아차산 정상까지 갔다가 같은 길로 돌아오는 코스",
+   "rank": 63,
+   "score": 6.25,
+   "previous_rank": 64
+  },
+  {
+   "id": "66f553de-1921-46b1-86c7-9a7f93d5c862",
+   "slug": "대관령",
+   "name": "대관령",
+   "rank": 64,
+   "score": 6.1832,
+   "previous_rank": 66
+  },
+  {
+   "id": "f316061b-f89d-43f1-b847-0c47ccb48646",
+   "slug": "투르-드-몽블랑",
+   "name": "투르 드 몽블랑",
+   "rank": 65,
+   "score": 6.149,
+   "previous_rank": 116
+  },
+  {
+   "id": "cd36ac61-f2f9-49ac-a983-ff1740f0f8ce",
+   "slug": "포천-한탄강-주상절리길",
+   "name": "포천 한탄강 주상절리길",
+   "rank": 66,
+   "score": 5.9914,
+   "previous_rank": 69
+  },
+  {
+   "id": "cb6fe360-4e8c-48f2-b3e7-869b78eaa935",
+   "slug": "안나푸르나",
+   "name": "안나푸르나",
+   "rank": 67,
+   "score": 5.7565,
+   "previous_rank": 53
+  },
+  {
+   "id": "ccb54d0e-3658-4129-bfe8-b3d1dd2d209a",
+   "slug": "팔공산",
+   "name": "팔공산",
+   "rank": 68,
+   "score": 5.5318,
+   "previous_rank": 106
+  },
+  {
+   "id": "0396964e-7a42-4900-b208-a1567102cc5b",
+   "slug": "아차산-해맞이광장-코스",
+   "name": "아차산 해맞이광장 코스",
+   "rank": 69,
+   "score": 5.0745,
+   "previous_rank": 185
+  },
+  {
+   "id": "14542e31-1a5e-42e9-82e6-50175d758295",
+   "slug": "네팔-안나푸르나-트레킹",
+   "name": "네팔 안나푸르나 트레킹",
+   "rank": 70,
+   "score": 4.9509,
+   "previous_rank": 175
+  },
+  {
+   "id": "b897f53e-1c88-43f9-a3d1-691a51b7291f",
+   "slug": "경북-문경새재-도립공원",
+   "name": "경북 문경새재 도립공원",
+   "rank": 71,
+   "score": 4.9076,
+   "previous_rank": 45
+  },
+  {
+   "id": "4015ee2d-39a6-4bfe-a1a4-4bb15bcc503e",
+   "slug": "이탈리아-돌로미티",
+   "name": "이탈리아 돌로미티",
+   "rank": 72,
+   "score": 4.8759,
+   "previous_rank": 78
+  },
+  {
+   "id": "17084004-8e22-4b26-a8bc-16630d5d45bb",
+   "slug": "치악산",
+   "name": "치악산",
+   "rank": 73,
+   "score": 4.8264,
+   "previous_rank": 135
+  },
+  {
+   "id": "251fbd69-4b59-4346-b582-2db2868d21f9",
+   "slug": "남산-산책로",
+   "name": "남산 산책로",
+   "rank": 74,
+   "score": 4.8039,
+   "previous_rank": 79
+  },
+  {
+   "id": "565efe86-3e13-463e-9e89-b9cabc43220b",
+   "slug": "제주-올레길-10코스",
+   "name": "제주 올레길 10코스",
+   "rank": 75,
+   "score": 4.8039,
+   "previous_rank": 30
+  },
+  {
+   "id": "7228de2b-f25a-4a5a-8991-b88d1ae2152e",
+   "slug": "백암산-전남-장성",
+   "name": "백암산 (전남 장성)",
+   "rank": 76,
+   "score": 4.7924,
+   "previous_rank": 176
+  },
+  {
+   "id": "4888b201-8e90-4160-9c70-d6f01be2e860",
+   "slug": "영취산",
+   "name": "영취산",
+   "rank": 77,
+   "score": 4.7575,
+   "previous_rank": 81
+  },
+  {
+   "id": "8a9c130c-e16a-4456-9a0e-3daef2bd2826",
+   "slug": "오대산국립공원",
+   "name": "오대산국립공원",
+   "rank": 78,
+   "score": 4.7558,
+   "previous_rank": 82
+  },
+  {
+   "id": "973310d6-7bc8-49db-9e4c-add2c9be72f9",
+   "slug": "강화-고려산",
+   "name": "강화 고려산",
+   "rank": 79,
+   "score": 4.7429,
+   "previous_rank": 148
+  },
+  {
+   "id": "e1c7588a-0af3-42a8-8da1-37bafe29f26a",
+   "slug": "북한산성-계곡길-및-산영루-동선",
+   "name": "북한산성 계곡길 및 산영루 동선",
+   "rank": 80,
+   "score": 4.7384,
+   "previous_rank": 84
+  },
+  {
+   "id": "34156283-7888-4b66-9234-554660d083d4",
+   "slug": "피츠-로이",
+   "name": "피츠 로이",
+   "rank": 81,
+   "score": 4.6762,
+   "previous_rank": 139
+  },
+  {
+   "id": "697b61fc-eb2f-40fa-92b3-01ccc623f2eb",
+   "slug": "응봉산",
+   "name": "응봉산",
+   "rank": 82,
+   "score": 4.6406,
+   "previous_rank": 85
+  },
+  {
+   "id": "ab360d1d-9b02-4d27-a788-66a8bdd5b061",
+   "slug": "광교산",
+   "name": "광교산",
+   "rank": 83,
+   "score": 4.4684,
+   "previous_rank": 86
+  },
+  {
+   "id": "7c0b3dcf-cf86-4483-9150-ad3dbef8a0e4",
+   "slug": "에베레스트-트레킹",
+   "name": "에베레스트 트레킹",
+   "rank": 84,
+   "score": 4.4196,
+   "previous_rank": 38
+  },
+  {
+   "id": "f03e392f-6a38-43d1-9129-761f38db7f73",
+   "slug": "카라코람-지역",
+   "name": "카라코람 지역",
+   "rank": 85,
+   "score": 4.4196,
+   "previous_rank": 87
+  },
+  {
+   "id": "e3be96ee-8020-45be-8573-837cb3805d62",
+   "slug": "뚜르-드-몽블랑-tmb",
+   "name": "뚜르 드 몽블랑 (TMB)",
+   "rank": 86,
+   "score": 4.3864,
+   "previous_rank": 43
+  },
+  {
+   "id": "da0f8530-cb59-409a-a911-93142404b16d",
+   "slug": "해파랑길",
+   "name": "해파랑길",
+   "rank": 87,
+   "score": 4.2568,
+   "previous_rank": 89
+  },
+  {
+   "id": "3fcda0da-476b-4ab0-b520-ced4e21f9aa5",
+   "slug": "아차산-둘레길",
+   "name": "아차산 둘레길",
+   "rank": 88,
+   "score": 4.2312,
+   "previous_rank": 90
+  },
+  {
+   "id": "c72876e5-bc8e-4e60-9210-f5e083ed00cd",
+   "slug": "w-트랙",
+   "name": "W 트랙",
+   "rank": 89,
+   "score": 4,
+   "previous_rank": 92
+  },
+  {
+   "id": "7d2c2755-9b5e-415f-9fe6-0293588181e1",
+   "slug": "아차산-코스",
+   "name": "아차산 코스",
+   "rank": 90,
+   "score": 3.9012,
+   "previous_rank": 94
+  },
+  {
+   "id": "34720895-8fdf-4ab0-8e8d-9f617df30fbd",
+   "slug": "마이산",
+   "name": "마이산",
+   "rank": 91,
+   "score": 3.8927,
+   "previous_rank": 95
+  },
+  {
+   "id": "7ad41d59-3de6-41db-aa62-3c5c7e0021ff",
+   "slug": "인왕산성곽길",
+   "name": "인왕산성곽길",
+   "rank": 92,
+   "score": 3.8927,
+   "previous_rank": 132
+  },
+  {
+   "id": "e54cb125-58b7-493a-8d2f-4702a753acb0",
+   "slug": "한양도성길",
+   "name": "한양도성길",
+   "rank": 93,
+   "score": 3.8927,
+   "previous_rank": 97
+  },
+  {
+   "id": "f42d96d0-62ee-47f7-8ebb-76fe17e59567",
+   "slug": "patagonia-south-american-region",
+   "name": "파타고니아 (지역)",
+   "rank": 94,
+   "score": 3.8927,
+   "previous_rank": 44
+  },
+  {
+   "id": "87618811-a729-4591-9481-23d32cbc7778",
+   "slug": "레이크루이스",
+   "name": "레이크루이스",
+   "rank": 95,
+   "score": 3.8798,
+   "previous_rank": 128
+  },
+  {
+   "id": "364446bd-c3ef-4cc7-8077-6a1be71bc664",
+   "slug": "조지아-카카서스-산맥",
+   "name": "조지아 카카서스 산맥",
+   "rank": 96,
+   "score": 3.8516,
+   "previous_rank": 186
+  },
+  {
+   "id": "0165f9df-f678-4f57-8981-bbccd0811cb7",
+   "slug": "아차산-생태공원-해맞이광장-정상",
+   "name": "아차산 생태공원 → 해맞이광장 → 정상",
+   "rank": 97,
+   "score": 3.651,
+   "previous_rank": 100
+  },
+  {
+   "id": "138af791-e97a-447f-8cd9-ad5110e3e852",
+   "slug": "장산",
+   "name": "장산",
+   "rank": 98,
+   "score": 3.651,
+   "previous_rank": 74
+  },
+  {
+   "id": "ed4c5486-77b2-4d4e-adcb-f78f9c2944e8",
+   "slug": "산양큰엉곶",
+   "name": "산양큰엉곶",
+   "rank": 99,
+   "score": 3.651,
+   "previous_rank": null
+  },
+  {
+   "id": "a591c595-7512-4883-8510-6223ad8e149d",
+   "slug": "마추픽추",
+   "name": "마추픽추",
+   "rank": 100,
+   "score": 3.5316,
+   "previous_rank": 73
+  }
+ ],
+ "_fetched_at": "2026-12-23T22:54:35+09:00",
+ "_stale_header": null
+}

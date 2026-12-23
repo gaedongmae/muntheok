@@ -1,0 +1,293 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": null,
+  "measured_at": null,
+  "generated_at": "2026-12-23T13:52:51.026Z"
+ },
+ "category": {
+  "key": "places-travel-attractions",
+  "name_ko": "관광 명소",
+  "name_en": "Tourist Attractions",
+  "name_ja": "観光名所・観光スポット",
+  "level": 3,
+  "geo_mode": null,
+  "priority": null,
+  "t": "place"
+ },
+ "total": 7,
+ "questions": [
+  {
+   "id": "ce547717-e30f-43ca-a433-a1f8f459032f",
+   "slug": "travel-attractions-best-general",
+   "text": "국내 관광 명소 추천해 줘",
+   "intent": "best",
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 100,
+    "search_component": null,
+    "estimate_component": 100,
+    "basis": "estimate_only",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": null,
+   "estimates": [
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "rank": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 1
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 1
+    }
+   ],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9,
+   "gate": null
+  },
+  {
+   "id": "2dcc77d0-02d0-4528-86de-1cb48ff9d5d4",
+   "slug": "attractions-families-ko",
+   "text": "가족이 가기 좋은 명소는?",
+   "intent": null,
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 80,
+    "search_component": 100,
+    "estimate_component": 60,
+    "basis": "combined",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": {
+    "naver_pc": 6,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-12-09T04:23:46.645+00:00"
+   },
+   "estimates": [
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "rank": 4
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 3
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 2
+    }
+   ],
+   "first_measured_week": "2026-05-17",
+   "weeks_measured": 13,
+   "gate": null
+  },
+  {
+   "id": "690dba99-920b-4c7d-96e5-8e592b5ed4e4",
+   "slug": "travel-attractions-best-general-4",
+   "text": "데이트하기 좋은 명소 추천해 줘",
+   "intent": "best",
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 80,
+    "search_component": null,
+    "estimate_component": 80,
+    "basis": "estimate_only",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": null,
+   "estimates": [
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "rank": 3
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 2
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 3
+    }
+   ],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9,
+   "gate": null
+  },
+  {
+   "id": "214170ab-9fb2-4dda-8c4c-678e26c049ee",
+   "slug": "travel-attractions-best-general-3",
+   "text": "야경 예쁜 명소 어디야?",
+   "intent": "best",
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 40,
+    "search_component": null,
+    "estimate_component": 40,
+    "basis": "estimate_only",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": null,
+   "estimates": [
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "rank": 2
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 4
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 5
+    }
+   ],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9,
+   "gate": null
+  },
+  {
+   "id": "e9d7e407-b766-4ebd-8c7b-775db535ff76",
+   "slug": "travel-attractions-best-general-2",
+   "text": "비 오는 날 가기 좋은 실내 명소 추천해 줘",
+   "intent": "best",
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 20,
+    "search_component": null,
+    "estimate_component": 20,
+    "basis": "estimate_only",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": null,
+   "estimates": [
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "rank": 5
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 5
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 4
+    }
+   ],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9,
+   "gate": null
+  },
+  {
+   "id": "d8eac6f5-695b-4519-b13e-c9fb46898c2e",
+   "slug": "landmarks-must-see-travelers-ko",
+   "text": "여행자가 꼭 봐야 할 랜드마크는?",
+   "intent": null,
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 0,
+    "search_component": 0,
+    "estimate_component": 0,
+    "basis": "combined",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": {
+    "naver_pc": 0,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-12-09T04:33:37.646+00:00"
+   },
+   "estimates": [
+    {
+     "model_id": "google/gemini-3.5-flash-lite",
+     "rank": 6
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 6
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 6
+    }
+   ],
+   "first_measured_week": "2026-05-17",
+   "weeks_measured": 13,
+   "gate": null
+  },
+  {
+   "id": "c65914d1-2a1f-4c82-aae7-9104ee0cabdb",
+   "slug": "tourist-attractions-world-ko",
+   "text": "세계 최고의 관광 명소는 어디인가?",
+   "intent": null,
+   "topic": null,
+   "region_id": null,
+   "status": "retired",
+   "retired_at": "2026-10-23T01:39:08.087+00:00",
+   "replaced_by": "travel-attractions-best-general",
+   "rank": {
+    "score": 25,
+    "search_component": 50,
+    "estimate_component": 0,
+    "basis": "combined",
+    "computed_at": "2026-10-22T06:04:52.502+00:00"
+   },
+   "signals": {
+    "naver_pc": 0,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-10-22T03:20:53.239+00:00"
+   },
+   "estimates": [
+    {
+     "model_id": "google/gemini-3.6-flash",
+     "rank": 3
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 3
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 1
+    }
+   ],
+   "first_measured_week": "2026-05-17",
+   "weeks_measured": 4,
+   "gate": null
+  }
+ ],
+ "_fetched_at": "2026-12-23T22:52:51+09:00"
+}

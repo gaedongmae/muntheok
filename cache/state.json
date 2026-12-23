@@ -1,0 +1,27 @@
+{
+ "mode": "live",
+ "mode_label": "실제 GenRank API",
+ "api_key_present": true,
+ "week_start": "2026-12-20",
+ "previous_week": "2026-12-13",
+ "methodology_version": "7.2",
+ "week_label": "2026-52주 (2026-12-20 측정)",
+ "source": "live",
+ "updated_at": "2026-12-23T22:54:40+09:00",
+ "notice": "",
+ "runs": {
+  "week_start": "2026-12-20",
+  "status": "completed",
+  "questions_total": 2938,
+  "questions_completed": 2938,
+  "completed_at": "2026-12-19T16:32:51.590323+00:00",
+  "runs_returned": 4
+ },
+ "questions": {
+  "places-travel-attractions": 7,
+  "places-travel-parks": 4,
+  "places-travel-unesco": 5,
+  "places-travel-mountains": 5,
+  "places-travel-islands": 5
+ }
+}

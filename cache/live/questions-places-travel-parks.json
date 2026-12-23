@@ -1,0 +1,173 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": null,
+  "measured_at": null,
+  "generated_at": "2026-12-23T13:52:51.821Z"
+ },
+ "category": {
+  "key": "places-travel-parks",
+  "name_ko": "국립공원",
+  "name_en": "National Parks",
+  "name_ja": "国立公園",
+  "level": 3,
+  "geo_mode": null,
+  "priority": null,
+  "t": "place"
+ },
+ "total": 4,
+ "questions": [
+  {
+   "id": "12aeccc5-9a4c-4f45-81ac-f7f80dd85f2f",
+   "slug": "national-parks-have-stunning-scenery-ko",
+   "text": "경관이 가장 빼어난 국립공원은?",
+   "intent": null,
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 100,
+    "search_component": 100,
+    "estimate_component": 100,
+    "basis": "combined",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": {
+    "naver_pc": 0,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-12-09T04:21:40.988+00:00"
+   },
+   "estimates": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 1
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 1
+    }
+   ],
+   "first_measured_week": "2026-05-17",
+   "weeks_measured": 13,
+   "gate": null
+  },
+  {
+   "id": "25f99c20-1388-479c-bfef-231f61ed1af9",
+   "slug": "national-parks-wildlife-ko",
+   "text": "야생동물을 보기 좋은 국립공원은?",
+   "intent": null,
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 25,
+    "search_component": 0,
+    "estimate_component": 50,
+    "basis": "combined",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": {
+    "naver_pc": 0,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-12-09T04:22:45.44+00:00"
+   },
+   "estimates": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 2
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 2
+    }
+   ],
+   "first_measured_week": "2026-05-17",
+   "weeks_measured": 13,
+   "gate": null
+  },
+  {
+   "id": "a3fb268f-ab35-4a61-b874-29f9f71784ed",
+   "slug": "travel-parks-best-general",
+   "text": "해외 국립공원 중에 가볼 만한 곳 추천해 줘",
+   "intent": "best",
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": 0,
+    "search_component": null,
+    "estimate_component": 0,
+    "basis": "estimate_only",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": null,
+   "estimates": [
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 3
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 3
+    }
+   ],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 9,
+   "gate": null
+  },
+  {
+   "id": "ac672cc1-3449-4e48-87bf-083dbf897467",
+   "slug": "national-parks-visit-ko",
+   "text": "가볼 만한 최고의 국립공원은 어디인가?",
+   "intent": null,
+   "topic": null,
+   "region_id": null,
+   "status": "retired",
+   "retired_at": "2026-10-23T01:39:08.087+00:00",
+   "replaced_by": "travel-parks-best-general",
+   "rank": {
+    "score": 87.5,
+    "search_component": 75,
+    "estimate_component": 100,
+    "basis": "combined",
+    "computed_at": "2026-10-22T06:04:52.502+00:00"
+   },
+   "signals": {
+    "naver_pc": 0,
+    "naver_mobile": null,
+    "google": null,
+    "fetched_at": "2026-10-22T03:20:53.238+00:00"
+   },
+   "estimates": [
+    {
+     "model_id": "google/gemini-3.6-flash",
+     "rank": 1
+    },
+    {
+     "model_id": "anthropic/claude-haiku-5.5",
+     "rank": 1
+    },
+    {
+     "model_id": "openai/gpt-6-luna",
+     "rank": 1
+    }
+   ],
+   "first_measured_week": "2026-05-17",
+   "weeks_measured": 5,
+   "gate": null
+  }
+ ],
+ "_fetched_at": "2026-12-23T22:52:51+09:00"
+}

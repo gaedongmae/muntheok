@@ -1,0 +1,101 @@
+{
+ "meta": {
+  "generated_at": "2026-12-23T22:45:00+09:00",
+  "methodology_version": "7.2"
+ },
+ "category": {
+  "key": "places-travel-islands",
+  "name_ko": "섬",
+  "name_en": "Islands",
+  "name_ja": null,
+  "level": 2,
+  "geo_mode": "country"
+ },
+ "week_start": "2026-12-20",
+ "previous_week": "2026-12-13",
+ "methodology_version": "7.2",
+ "total": 252,
+ "offset": 0,
+ "rankings": [
+  {
+   "id": "fx-islands-01",
+   "slug": "nami-island",
+   "name": "남이섬",
+   "rank": 1,
+   "score": 83.0,
+   "previous_rank": 1
+  },
+  {
+   "id": "fx-islands-02",
+   "slug": "odongdo-lighthouse",
+   "name": "오동도 등대",
+   "rank": 2,
+   "score": 68.7,
+   "previous_rank": 3
+  },
+  {
+   "id": "fx-islands-03",
+   "slug": "seongsan-ilchulbong",
+   "name": "성산일출봉",
+   "rank": 3,
+   "score": 63.4,
+   "previous_rank": 2
+  },
+  {
+   "id": "fx-islands-04",
+   "slug": "hallasan",
+   "name": "한라산",
+   "rank": 4,
+   "score": 59.2,
+   "previous_rank": 4
+  },
+  {
+   "id": "fx-islands-05",
+   "slug": "cheonjiyeon-waterfall",
+   "name": "천지연폭포",
+   "rank": 5,
+   "score": 54.6,
+   "previous_rank": 6
+  },
+  {
+   "id": "fx-islands-06",
+   "slug": "ulleungdo-island",
+   "name": "울릉도",
+   "rank": 6,
+   "score": 48.9,
+   "previous_rank": 5
+  },
+  {
+   "id": "fx-islands-07",
+   "slug": "cheongsando-island",
+   "name": "청산도",
+   "rank": 7,
+   "score": 42.1,
+   "previous_rank": 8
+  },
+  {
+   "id": "fx-islands-08",
+   "slug": "bogildo-island",
+   "name": "보길도",
+   "rank": 8,
+   "score": 38.5,
+   "previous_rank": 7
+  },
+  {
+   "id": "fx-islands-09",
+   "slug": "ganghwado-island",
+   "name": "강화도",
+   "rank": 9,
+   "score": 34.0,
+   "previous_rank": 9
+  },
+  {
+   "id": "fx-islands-10",
+   "slug": "dokdo-island",
+   "name": "독도",
+   "rank": 10,
+   "score": 30.2,
+   "previous_rank": null
+  }
+ ]
+}

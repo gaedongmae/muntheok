@@ -1,0 +1,829 @@
+{
+ "meta": {
+  "api_version": "v2",
+  "language": "ko",
+  "scope": "national",
+  "region_id": null,
+  "methodology_version": "7.2",
+  "week_start": "2026-12-20",
+  "measured_at": null,
+  "generated_at": "2026-12-23T13:53:36.183Z"
+ },
+ "category": {
+  "key": "places-travel-islands",
+  "name_ko": "섬",
+  "name_en": "Islands",
+  "name_ja": "島・離島",
+  "level": 3,
+  "geo_mode": null
+ },
+ "week_start": "2026-12-20",
+ "previous_week": "2026-12-13",
+ "methodology_version": "7.2",
+ "total": 252,
+ "offset": 0,
+ "rankings": [
+  {
+   "id": "3ac3ce7a-c3e8-4344-9567-30ee1b39bea9",
+   "slug": "제주",
+   "name": "제주",
+   "rank": 1,
+   "score": 132.951,
+   "previous_rank": 1
+  },
+  {
+   "id": "2c28397e-59c3-42c6-8e00-15149aa9da03",
+   "slug": "몰디브",
+   "name": "몰디브",
+   "rank": 2,
+   "score": 113.5438,
+   "previous_rank": 3
+  },
+  {
+   "id": "4af23cb0-a853-4a50-b299-4e7ff6eca430",
+   "slug": "울릉도",
+   "name": "울릉도",
+   "rank": 3,
+   "score": 101.1536,
+   "previous_rank": 2
+  },
+  {
+   "id": "97ed5722-ea2e-4e76-9c69-6008c40ea758",
+   "slug": "우도",
+   "name": "우도",
+   "rank": 4,
+   "score": 77.0622,
+   "previous_rank": 4
+  },
+  {
+   "id": "ce481751-64a5-47df-9d8e-755af6909f35",
+   "slug": "발리",
+   "name": "발리",
+   "rank": 5,
+   "score": 67.5123,
+   "previous_rank": 5
+  },
+  {
+   "id": "ae3bf805-a1da-4d9a-8cfd-79b7a8e87833",
+   "slug": "청산도",
+   "name": "청산도",
+   "rank": 6,
+   "score": 51.2785,
+   "previous_rank": 6
+  },
+  {
+   "id": "a8b6fba5-b3eb-4ae6-94a0-6a8b5ba7db0d",
+   "slug": "거제도",
+   "name": "거제도",
+   "rank": 7,
+   "score": 41.5965,
+   "previous_rank": 7
+  },
+  {
+   "id": "49c16c27-551e-4c58-a2a9-932d3156926c",
+   "slug": "코-사무이",
+   "name": "코 사무이",
+   "rank": 8,
+   "score": 34.2901,
+   "previous_rank": 9
+  },
+  {
+   "id": "98e830a7-e491-4694-b7e5-7268912e9d3e",
+   "slug": "강화도",
+   "name": "강화도",
+   "rank": 9,
+   "score": 32.5623,
+   "previous_rank": 12
+  },
+  {
+   "id": "aeff317e-31fa-42e4-a563-f628922a1ae1",
+   "slug": "하와이",
+   "name": "하와이",
+   "rank": 10,
+   "score": 29.7267,
+   "previous_rank": 17
+  },
+  {
+   "id": "43099c24-92d3-464d-b67b-a3aa53aa2d58",
+   "slug": "오키나와",
+   "name": "오키나와",
+   "rank": 11,
+   "score": 28.8184,
+   "previous_rank": 14
+  },
+  {
+   "id": "6beb0322-6e99-4749-aa60-986884abbbf1",
+   "slug": "팔라완",
+   "name": "팔라완",
+   "rank": 12,
+   "score": 27.7914,
+   "previous_rank": 13
+  },
+  {
+   "id": "b98af4c4-c8e7-4a8e-a3f2-5a96481eec7d",
+   "slug": "마우이",
+   "name": "마우이",
+   "rank": 13,
+   "score": 26.6918,
+   "previous_rank": 10
+  },
+  {
+   "id": "291ed9a1-76be-4f8f-bcfe-4ad5faf09faf",
+   "slug": "욕지도",
+   "name": "욕지도",
+   "rank": 14,
+   "score": 25.852,
+   "previous_rank": 26
+  },
+  {
+   "id": "1055fade-b4c8-4d74-945c-8b4f6bbc7aa1",
+   "slug": "보라보라",
+   "name": "보라보라",
+   "rank": 15,
+   "score": 25.4949,
+   "previous_rank": 15
+  },
+  {
+   "id": "033b7736-85fd-458b-988d-16e52328d201",
+   "slug": "금오도",
+   "name": "금오도",
+   "rank": 16,
+   "score": 25.3712,
+   "previous_rank": 25
+  },
+  {
+   "id": "950d5ce0-ea93-488f-be2f-0d4985b08cc4",
+   "slug": "오아후",
+   "name": "오아후",
+   "rank": 17,
+   "score": 25.1472,
+   "previous_rank": 21
+  },
+  {
+   "id": "b24af07c-dbd6-4274-8310-ae18f4512d72",
+   "slug": "필리핀-보홀",
+   "name": "필리핀 보홀",
+   "rank": 18,
+   "score": 24.3447,
+   "previous_rank": 18
+  },
+  {
+   "id": "c45753d6-e747-4cfa-b123-74b9a346c585",
+   "slug": "선유도",
+   "name": "선유도",
+   "rank": 19,
+   "score": 23.9695,
+   "previous_rank": 8
+  },
+  {
+   "id": "3aa9939c-cac7-4362-b22c-d1fcea96c016",
+   "slug": "푸꾸옥",
+   "name": "푸꾸옥",
+   "rank": 20,
+   "score": 23.521,
+   "previous_rank": 11
+  },
+  {
+   "id": "d2f9a814-bc21-41c3-a93d-9901919b27ac",
+   "slug": "에콰도르-갈라파고스-제도",
+   "name": "에콰도르 갈라파고스 제도",
+   "rank": 21,
+   "score": 22.6832,
+   "previous_rank": 20
+  },
+  {
+   "id": "9ff5eddc-f04c-4eb3-b78a-d5e03e21e7bb",
+   "slug": "제부도",
+   "name": "제부도",
+   "rank": 22,
+   "score": 21.4791,
+   "previous_rank": 37
+  },
+  {
+   "id": "35f0f841-cb7e-44ea-8523-17293ac1e5a2",
+   "slug": "세인트루시아",
+   "name": "세인트루시아",
+   "rank": 23,
+   "score": 20.4753,
+   "previous_rank": 16
+  },
+  {
+   "id": "74ac0f1e-0551-49d4-aaba-273ab70cb7b5",
+   "slug": "소매물도",
+   "name": "소매물도",
+   "rank": 24,
+   "score": 20.2871,
+   "previous_rank": 24
+  },
+  {
+   "id": "5d8b35aa-4614-4e1a-b163-5b1e52799198",
+   "slug": "제주-우도",
+   "name": "제주 (우도)",
+   "rank": 25,
+   "score": 18.6174,
+   "previous_rank": 51
+  },
+  {
+   "id": "942674f8-6be6-459d-9f13-95c2f122db82",
+   "slug": "이시가키섬",
+   "name": "이시가키섬",
+   "rank": 26,
+   "score": 18.4649,
+   "previous_rank": 23
+  },
+  {
+   "id": "c5c33171-4d6d-4a7b-80a0-40623c2335f8",
+   "slug": "오키나와-케라마-제도",
+   "name": "오키나와 케라마 제도",
+   "rank": 27,
+   "score": 17.8806,
+   "previous_rank": 33
+  },
+  {
+   "id": "c5483463-fd65-4357-837a-6ca1a0e776fb",
+   "slug": "아루바",
+   "name": "아루바",
+   "rank": 28,
+   "score": 17.7122,
+   "previous_rank": 29
+  },
+  {
+   "id": "995b2998-f30a-4e6c-a6d0-78baa17c4749",
+   "slug": "세부",
+   "name": "세부",
+   "rank": 29,
+   "score": 17.121,
+   "previous_rank": 30
+  },
+  {
+   "id": "df152122-b2ee-430f-a5c4-f9472043fa81",
+   "slug": "피지",
+   "name": "피지",
+   "rank": 30,
+   "score": 16.8556,
+   "previous_rank": 27
+  },
+  {
+   "id": "2a8f368c-78fe-4eca-ac1f-93d851ee3d26",
+   "slug": "푸켓",
+   "name": "푸켓",
+   "rank": 31,
+   "score": 16.6443,
+   "previous_rank": 22
+  },
+  {
+   "id": "ae2cded8-e8b9-4781-874c-18e2ab2d4a7e",
+   "slug": "미야코지마",
+   "name": "미야코지마",
+   "rank": 32,
+   "score": 16.5134,
+   "previous_rank": 19
+  },
+  {
+   "id": "45018791-3251-45a0-81f8-a825df454786",
+   "slug": "남해-섬",
+   "name": "남해 (섬)",
+   "rank": 33,
+   "score": 16.1129,
+   "previous_rank": 35
+  },
+  {
+   "id": "78aaf148-2bb2-49af-a4d6-e2e36c40b538",
+   "slug": "푸껫",
+   "name": "푸껫",
+   "rank": 34,
+   "score": 15.177,
+   "previous_rank": 55
+  },
+  {
+   "id": "d947cba5-7329-43ca-9702-e9d61fe36ec2",
+   "slug": "신시도",
+   "name": "신시도",
+   "rank": 35,
+   "score": 14.8844,
+   "previous_rank": 67
+  },
+  {
+   "id": "0027d1f1-0959-4574-8252-58bc3c17fe76",
+   "slug": "인도네시아-길리-제도-gili-islands",
+   "name": "인도네시아 길리 제도 (Gili Islands)",
+   "rank": 36,
+   "score": 14.6924,
+   "previous_rank": 45
+  },
+  {
+   "id": "c12013a9-5a71-4f1d-ae2e-e22f5126d300",
+   "slug": "누사-페니다-섬",
+   "name": "누사 페니다 섬",
+   "rank": 37,
+   "score": 14.5379,
+   "previous_rank": 46
+  },
+  {
+   "id": "badd4380-7aac-4693-a87f-a94477bb320f",
+   "slug": "산토리니",
+   "name": "산토리니",
+   "rank": 38,
+   "score": 14.326,
+   "previous_rank": 44
+  },
+  {
+   "id": "8c5368b2-f67e-491b-bdb7-6b4d020cd29b",
+   "slug": "신안-퍼플섬-반월도-박지도",
+   "name": "신안 퍼플섬 (반월도·박지도)",
+   "rank": 39,
+   "score": 13.735,
+   "previous_rank": 48
+  },
+  {
+   "id": "91620fa4-a41b-4411-8c8f-44c0a595035a",
+   "slug": "완도-청산도",
+   "name": "완도 청산도",
+   "rank": 40,
+   "score": 13.5149,
+   "previous_rank": 28
+  },
+  {
+   "id": "49bcc3ba-59b6-49b6-b005-062cce0db4bf",
+   "slug": "세이셸",
+   "name": "세이셸",
+   "rank": 41,
+   "score": 12.7646,
+   "previous_rank": 36
+  },
+  {
+   "id": "92d03fa0-1396-4d99-86ff-864d617beffa",
+   "slug": "인도네시아-길리-트라왕안",
+   "name": "인도네시아 길리 트라왕안",
+   "rank": 42,
+   "score": 12.7095,
+   "previous_rank": 58
+  },
+  {
+   "id": "0d8a2ff3-00b6-41fe-8e93-32798144ef48",
+   "slug": "석모도",
+   "name": "석모도",
+   "rank": 43,
+   "score": 12.4812,
+   "previous_rank": 39
+  },
+  {
+   "id": "e66b3a44-6200-4ed0-b3fc-ea37a2082d0c",
+   "slug": "거제-외도-보타니아",
+   "name": "거제 외도 보타니아",
+   "rank": 44,
+   "score": 12.3404,
+   "previous_rank": 54
+  },
+  {
+   "id": "59a1ffcb-0cad-4820-8632-6a00f78982aa",
+   "slug": "남이섬",
+   "name": "남이섬",
+   "rank": 45,
+   "score": 12.2174,
+   "previous_rank": 87
+  },
+  {
+   "id": "e4c1e4bb-5786-4096-b0b5-ebeea29fbc3f",
+   "slug": "라자암팟",
+   "name": "라자암팟",
+   "rank": 46,
+   "score": 11.9612,
+   "previous_rank": 31
+  },
+  {
+   "id": "ebdf72fe-e19c-4617-9043-99a09d454a12",
+   "slug": "제주도-문섬",
+   "name": "제주도 문섬",
+   "rank": 47,
+   "score": 11.6722,
+   "previous_rank": 85
+  },
+  {
+   "id": "bd6e4eab-76f8-453b-a86b-5842c56a83fb",
+   "slug": "독도",
+   "name": "독도",
+   "rank": 48,
+   "score": 11.6468,
+   "previous_rank": 43
+  },
+  {
+   "id": "a4de6cdf-a393-4d73-a80c-a6ee00bd01c2",
+   "slug": "필리핀",
+   "name": "필리핀",
+   "rank": 49,
+   "score": 11.0392,
+   "previous_rank": 50
+  },
+  {
+   "id": "4be2d813-e24d-482e-91ba-39219b267f26",
+   "slug": "사이판",
+   "name": "사이판",
+   "rank": 50,
+   "score": 10.8791,
+   "previous_rank": 52
+  },
+  {
+   "id": "4c2b2319-2eab-4c62-995b-eb025f6e5859",
+   "slug": "보라카이",
+   "name": "보라카이",
+   "rank": 51,
+   "score": 10.8039,
+   "previous_rank": 34
+  },
+  {
+   "id": "cdb66026-7d19-4ef5-b32a-8fbc9ced26ce",
+   "slug": "모리셔스",
+   "name": "모리셔스",
+   "rank": 52,
+   "score": 10.7884,
+   "previous_rank": 65
+  },
+  {
+   "id": "34dca8f2-0077-4354-b6cf-e540c699a68b",
+   "slug": "발리카삭-섬",
+   "name": "발리카삭 섬",
+   "rank": 53,
+   "score": 10.7808,
+   "previous_rank": 53
+  },
+  {
+   "id": "72be9d9e-b7e8-4225-ad59-4fd68aae463e",
+   "slug": "홍도",
+   "name": "홍도",
+   "rank": 54,
+   "score": 10.7559,
+   "previous_rank": 40
+  },
+  {
+   "id": "07757847-d648-4797-8be6-283aeb3007ac",
+   "slug": "외도",
+   "name": "외도",
+   "rank": 55,
+   "score": 10.7456,
+   "previous_rank": 32
+  },
+  {
+   "id": "6b78cdf5-3023-4f57-99e3-222c918f1800",
+   "slug": "인천-영종도",
+   "name": "인천 영종도",
+   "rank": 56,
+   "score": 10.556,
+   "previous_rank": 57
+  },
+  {
+   "id": "800b3f84-8ccf-4f46-b7fd-d3f7f17fce08",
+   "slug": "고군산군도",
+   "name": "고군산군도",
+   "rank": 57,
+   "score": 10.3077,
+   "previous_rank": 38
+  },
+  {
+   "id": "2986471e-f20f-4984-9812-d2975c11b8f2",
+   "slug": "신안-비금도",
+   "name": "신안 비금도",
+   "rank": 58,
+   "score": 10.2072,
+   "previous_rank": 78
+  },
+  {
+   "id": "20177160-b2d6-4a8a-af50-3476e5fd3fbf",
+   "slug": "대만-소류구",
+   "name": "대만 소류구",
+   "rank": 59,
+   "score": 10.1241,
+   "previous_rank": 47
+  },
+  {
+   "id": "76bf1534-7c7a-48db-afba-667cb3862528",
+   "slug": "마데이라",
+   "name": "마데이라",
+   "rank": 60,
+   "score": 10.111,
+   "previous_rank": 42
+  },
+  {
+   "id": "0068ce31-ba99-43ed-81a1-a56d124eb0e1",
+   "slug": "사이판-마나가하섬",
+   "name": "사이판 마나가하섬",
+   "rank": 61,
+   "score": 9.5346,
+   "previous_rank": 49
+  },
+  {
+   "id": "81d4dc62-bdd4-4cbc-982b-c948ccf39c41",
+   "slug": "보네르",
+   "name": "보네르",
+   "rank": 62,
+   "score": 9.2546,
+   "previous_rank": 64
+  },
+  {
+   "id": "b422673b-db43-4c71-95bb-0392639c9567",
+   "slug": "길리-메노",
+   "name": "길리 메노",
+   "rank": 63,
+   "score": 9.1621,
+   "previous_rank": 74
+  },
+  {
+   "id": "95960b82-49f8-4545-ba24-c509c76e3113",
+   "slug": "카우아이",
+   "name": "카우아이",
+   "rank": 64,
+   "score": 8.895,
+   "previous_rank": 61
+  },
+  {
+   "id": "ca7775ca-0c18-4584-a318-8f6d3ccd8a00",
+   "slug": "porto-santo-island",
+   "name": "Porto Santo Island",
+   "rank": 65,
+   "score": 8.8064,
+   "previous_rank": 88
+  },
+  {
+   "id": "d0f8720d-0300-4717-b9da-104f4ab8afdb",
+   "slug": "거문도",
+   "name": "거문도",
+   "rank": 66,
+   "score": 8.4024,
+   "previous_rank": 70
+  },
+  {
+   "id": "0d83f417-07dc-4de6-8814-8168dfe8fb60",
+   "slug": "코론-섬",
+   "name": "코론 섬",
+   "rank": 67,
+   "score": 8.383,
+   "previous_rank": 202
+  },
+  {
+   "id": "cf033f89-3458-49c6-9356-76c1ea4d8e0e",
+   "slug": "누사-렘봉안",
+   "name": "누사 렘봉안",
+   "rank": 68,
+   "score": 8.3353,
+   "previous_rank": 69
+  },
+  {
+   "id": "6475e295-b1c9-4288-9905-8610b8c6548b",
+   "slug": "피피섬",
+   "name": "피피섬",
+   "rank": 69,
+   "score": 8.0251,
+   "previous_rank": 66
+  },
+  {
+   "id": "d2359cde-87ae-4f63-bcce-510a40dc0a14",
+   "slug": "그랜드-케이맨",
+   "name": "그랜드 케이맨",
+   "rank": 70,
+   "score": 8.0143,
+   "previous_rank": 73
+  },
+  {
+   "id": "ce1933bd-f828-4c8f-9e89-7369be0b0d11",
+   "slug": "크레타",
+   "name": "크레타",
+   "rank": 71,
+   "score": 8.0046,
+   "previous_rank": 71
+  },
+  {
+   "id": "d7ed57fd-038c-4a28-9dfb-c922de1b59e8",
+   "slug": "빅아일랜드",
+   "name": "빅아일랜드",
+   "rank": 72,
+   "score": 7.7006,
+   "previous_rank": 41
+  },
+  {
+   "id": "a05b9ce4-24b9-4322-8f41-8ddc9464d8d6",
+   "slug": "아이르",
+   "name": "아이르",
+   "rank": 73,
+   "score": 7.5361,
+   "previous_rank": 76
+  },
+  {
+   "id": "7ee83f26-880d-474a-8736-3e9310289974",
+   "slug": "교동도",
+   "name": "교동도",
+   "rank": 74,
+   "score": 7.3799,
+   "previous_rank": 127
+  },
+  {
+   "id": "af4e4758-280e-4dd1-abd7-dc54f0ad2945",
+   "slug": "범섬",
+   "name": "범섬",
+   "rank": 75,
+   "score": 7.3489,
+   "previous_rank": 140
+  },
+  {
+   "id": "c606905c-3522-47f1-9bdd-29130f815ad7",
+   "slug": "반월도",
+   "name": "반월도",
+   "rank": 76,
+   "score": 7.2886,
+   "previous_rank": 60
+  },
+  {
+   "id": "c195bed8-203e-46d4-92a3-0ca7958e9cb2",
+   "slug": "길리섬",
+   "name": "길리섬",
+   "rank": 77,
+   "score": 7.152,
+   "previous_rank": 59
+  },
+  {
+   "id": "e2033147-e1de-4c50-855d-964a9cd34e5b",
+   "slug": "비진도",
+   "name": "비진도",
+   "rank": 78,
+   "score": 6.9961,
+   "previous_rank": 68
+  },
+  {
+   "id": "517b746d-9b38-432f-8881-29004378d66d",
+   "slug": "터크스-케이커스-제도",
+   "name": "터크스 케이커스 제도",
+   "rank": 79,
+   "score": 6.9633,
+   "previous_rank": 56
+  },
+  {
+   "id": "5a457209-c6ec-4ef7-9683-335a053c7d96",
+   "slug": "자메이카",
+   "name": "자메이카",
+   "rank": 80,
+   "score": 6.8448,
+   "previous_rank": 79
+  },
+  {
+   "id": "1cc94e02-0815-4453-a24b-a8156b5a15b1",
+   "slug": "오동도",
+   "name": "오동도",
+   "rank": 81,
+   "score": 6.8345,
+   "previous_rank": 199
+  },
+  {
+   "id": "d1ae325b-1d05-48ec-b4b1-1baec1eaf8a3",
+   "slug": "쑥섬",
+   "name": "쑥섬",
+   "rank": 82,
+   "score": 6.8228,
+   "previous_rank": 80
+  },
+  {
+   "id": "a88ebf31-022a-4635-b6a2-26f78e08d414",
+   "slug": "마르티니크",
+   "name": "마르티니크",
+   "rank": 83,
+   "score": 6.7231,
+   "previous_rank": 116
+  },
+  {
+   "id": "ab547f68-c582-4de3-8d83-bd8f1b382d17",
+   "slug": "태국-시밀란-제도",
+   "name": "태국 시밀란 제도",
+   "rank": 84,
+   "score": 6.6589,
+   "previous_rank": 95
+  },
+  {
+   "id": "4ecb3b7e-a4de-4106-ab9b-9a3ac3db25ee",
+   "slug": "트리니다드-토바고",
+   "name": "트리니다드 토바고",
+   "rank": 85,
+   "score": 6.6161,
+   "previous_rank": 119
+  },
+  {
+   "id": "7a2778f5-1d30-436a-b991-551b03d49503",
+   "slug": "태국",
+   "name": "태국",
+   "rank": 86,
+   "score": 6.5549,
+   "previous_rank": 84
+  },
+  {
+   "id": "73b55c04-ae05-4d85-862c-594b5eee42c9",
+   "slug": "united-states-virgin-islands",
+   "name": "United States Virgin Islands",
+   "rank": 87,
+   "score": 6.5209,
+   "previous_rank": 122
+  },
+  {
+   "id": "c3b234ea-6721-43dc-908e-b0eb4ef43f70",
+   "slug": "포르투-산투",
+   "name": "포르투 산투",
+   "rank": 88,
+   "score": 6.4468,
+   "previous_rank": 63
+  },
+  {
+   "id": "bd893669-9366-41c3-a84c-13bad7aab6e7",
+   "slug": "아조레스-제도",
+   "name": "아조레스 제도",
+   "rank": 89,
+   "score": 6.3908,
+   "previous_rank": 89
+  },
+  {
+   "id": "76aefcb8-b39b-403b-adeb-0ef80012717a",
+   "slug": "신안-자은도",
+   "name": "신안 자은도",
+   "rank": 90,
+   "score": 6.3374,
+   "previous_rank": 72
+  },
+  {
+   "id": "bfa8b56d-2156-42f4-a704-8736a6f927c1",
+   "slug": "거제-해금강",
+   "name": "거제 해금강",
+   "rank": 91,
+   "score": 6.3233,
+   "previous_rank": 90
+  },
+  {
+   "id": "6b439292-af71-4d8e-b7e2-a46e6b4a37fe",
+   "slug": "프렌치-폴리네시아",
+   "name": "프렌치 폴리네시아",
+   "rank": 92,
+   "score": 6.3142,
+   "previous_rank": 91
+  },
+  {
+   "id": "39d1f912-b8ae-4e8a-93ec-7bd4428d37d0",
+   "slug": "호주-그레이트-배리어-리프",
+   "name": "호주 그레이트 배리어 리프",
+   "rank": 93,
+   "score": 6.2667,
+   "previous_rank": 92
+  },
+  {
+   "id": "4bf62d84-ff41-4f94-815f-b6d9224e3a3b",
+   "slug": "팔라우",
+   "name": "팔라우",
+   "rank": 94,
+   "score": 6.2555,
+   "previous_rank": 93
+  },
+  {
+   "id": "33338b22-25c5-4ae4-ba3c-31aa20215368",
+   "slug": "꼬사무이",
+   "name": "꼬사무이",
+   "rank": 95,
+   "score": 6.1378,
+   "previous_rank": 151
+  },
+  {
+   "id": "0af24190-e53c-45ce-9269-2f34cd048ebd",
+   "slug": "발리-멘장안",
+   "name": "발리 멘장안",
+   "rank": 96,
+   "score": 5.9637,
+   "previous_rank": 150
+  },
+  {
+   "id": "aa7debce-98b4-48ea-8475-c00130c67914",
+   "slug": "프라슬린-praslin",
+   "name": "프라슬린(Praslin)",
+   "rank": 97,
+   "score": 5.9298,
+   "previous_rank": 153
+  },
+  {
+   "id": "5f810e00-3822-4824-ac52-852b4905bf72",
+   "slug": "꼬타오",
+   "name": "꼬타오",
+   "rank": 98,
+   "score": 5.8846,
+   "previous_rank": 154
+  },
+  {
+   "id": "3ac5522c-cd4b-451c-b526-8f0161851f33",
+   "slug": "일본-이시가키",
+   "name": "일본 이시가키",
+   "rank": 99,
+   "score": 5.75,
+   "previous_rank": null
+  },
+  {
+   "id": "c48e91e9-0fdb-4901-aff2-479d4556bb48",
+   "slug": "타히티",
+   "name": "타히티",
+   "rank": 100,
+   "score": 5.7064,
+   "previous_rank": 106
+  }
+ ],
+ "_fetched_at": "2026-12-23T22:54:36+09:00",
+ "_stale_header": null
+}

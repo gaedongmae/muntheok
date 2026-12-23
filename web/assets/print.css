@@ -1,0 +1,10 @@
+/* 출발 전 체크리스트 인쇄용 */
+body { background: #fff !important; color: #000 !important; font-size: 12pt; }
+.site-header, .fixture-banner, .site-footer, .site-nav, .mode-section, .verdict-section,
+.ranking-controls, .ranking-list-wrap, .place-detail, .meter-section, .sources, .course,
+#copy-checklist, #print-page, .checklist-actions .btn, .copy-state, .skip { display: none !important; }
+.checklist { display: block !important; padding: 0 !important; }
+.checklist-list li { border-color: #000 !important; font-size: 13pt; padding: 10pt 0; }
+.checklist-list .num { font-size: 15pt; }
+.fine { color: #333 !important; font-size: 9pt; }
+h2 { font-size: 18pt; }

@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+cache/live/_etags.json
+verify_result.json
+# Raw portal cache and downloaded pages (large, temporary; keep local only)
+data/_raw/_portal_cache/
+data/_raw/*.html
+data/_raw/*.js
+data/_raw/*_headers.txt

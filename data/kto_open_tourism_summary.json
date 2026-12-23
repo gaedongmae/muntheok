@@ -1,0 +1,37 @@
+{
+  "source": "한국관광공사_열린관광지목록 (공공데이터포털 파일데이터 15105717)",
+  "dataset_name": "한국관광공사_열린관광지목록_20220804",
+  "original_filename": "한국관광공사선정_열린관광지내역_20220804.csv",
+  "dataset_page": "https://www.data.go.kr/data/15105717/fileData.do",
+  "download_endpoint": "https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000002596656&fileDetailSn=1",
+  "license": "이용허락범위 제한 없음 (공공데이터포털 표기)",
+  "encoding": "CP949 (EUC-KR 계열). UTF-8 변환본을 함께 둠",
+  "downloaded_at": "2026-12-23T22:22:10+09:00",
+  "rows": 112,
+  "columns": [
+    "순번",
+    "지역분류",
+    "관광지명",
+    "설명",
+    "주소",
+    "연락처"
+  ],
+  "regions": {
+    "수도권": 13,
+    "충청권": 15,
+    "전라권": 44,
+    "경상권": 19,
+    "강원권": 17,
+    "제주권": 4
+  },
+  "duplicate_names": {
+    "남원관광지": 2
+  },
+  "facility_fields_present": false,
+  "facility_fields_note": "CSV에는 순번·지역분류·관광지명·설명·주소·연락처 6개 컬럼만 있다. 입구·경사로·화장실 등 시설 항목은 없다. 시설별 무장애 정보는 열린관광 모두의 여행 상세 페이지(무장애 편의정보)에서 확인했다.",
+  "contact_examples": [
+    "인천 중구 문화유산팀 032-760-6448",
+    "032-764-0842",
+    "032-777-1330"
+  ]
+}
